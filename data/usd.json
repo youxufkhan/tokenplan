@@ -2230,8 +2230,8 @@
       "agenticIndex": 50.2,
       "costPerTaskUsd": 1.9885,
       "valuePerUsd": 25.2,
-      "inputUsd": 4,
-      "outputUsd": 20
+      "inputUsd": 5,
+      "outputUsd": 30
     },
     {
       "model": "GPT-6 Astra (Xhigh)",
@@ -2300,8 +2300,8 @@
       "agenticIndex": 47.4,
       "costPerTaskUsd": 1.1844,
       "valuePerUsd": 40,
-      "inputUsd": 4,
-      "outputUsd": 20
+      "inputUsd": 5,
+      "outputUsd": 30
     },
     {
       "model": "Claude Fable 5.1 (Low, Default Fallback)",
@@ -2360,8 +2360,8 @@
       "agenticIndex": 44.2,
       "costPerTaskUsd": 0.808,
       "valuePerUsd": 54.7,
-      "inputUsd": 4,
-      "outputUsd": 20
+      "inputUsd": 5,
+      "outputUsd": 30
     },
     {
       "model": "Claude Sonnet 5 (Max)",
@@ -2490,8 +2490,8 @@
       "agenticIndex": 39.7,
       "costPerTaskUsd": 0.505,
       "valuePerUsd": 78.6,
-      "inputUsd": 4,
-      "outputUsd": 20
+      "inputUsd": 5,
+      "outputUsd": 30
     },
     {
       "model": "Gemini 3.8 Flash (Medium)",
@@ -2610,8 +2610,8 @@
       "agenticIndex": 31.6,
       "costPerTaskUsd": 0.2606,
       "valuePerUsd": 121.3,
-      "inputUsd": 4,
-      "outputUsd": 20
+      "inputUsd": 5,
+      "outputUsd": 30
     },
     {
       "model": "Quasar 438B (Max, Based on GLM-5.2)",
