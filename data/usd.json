@@ -2700,8 +2700,8 @@
       "agenticIndex": 26.3,
       "costPerTaskUsd": 0.1275,
       "valuePerUsd": 206.3,
-      "inputUsd": 0.1119,
-      "outputUsd": 0.2338
+      "inputUsd": 0.11,
+      "outputUsd": 0.23
     },
     {
       "model": "DeepSeek V4 Pro 0424 (Max)",
@@ -2710,7 +2710,7 @@
       "agenticIndex": 26.3,
       "costPerTaskUsd": 0.1215,
       "valuePerUsd": 216.5,
-      "inputUsd": 1.5016,
+      "inputUsd": 1.5,
       "outputUsd": 3.2
     },
     {
@@ -2830,8 +2830,8 @@
       "agenticIndex": 22.2,
       "costPerTaskUsd": 0.0983,
       "valuePerUsd": 225.8,
-      "inputUsd": 0.1119,
-      "outputUsd": 0.2338
+      "inputUsd": 0.11,
+      "outputUsd": 0.23
     },
     {
       "model": "MiMo-V2.5-Pro (Reasoning)",
@@ -2840,8 +2840,8 @@
       "agenticIndex": 21.3,
       "costPerTaskUsd": 0.1493,
       "valuePerUsd": 142.7,
-      "inputUsd": 0.348,
-      "outputUsd": 0.696
+      "inputUsd": 0.35,
+      "outputUsd": 0.7
     },
     {
       "model": "Kimi K2.7 Code",
@@ -2950,8 +2950,8 @@
       "agenticIndex": 15.8,
       "costPerTaskUsd": 0.0418,
       "valuePerUsd": 378,
-      "inputUsd": 0.112,
-      "outputUsd": 0.224
+      "inputUsd": 0.11,
+      "outputUsd": 0.22
     },
     {
       "model": "Grok 4.3 (High)",
@@ -3020,7 +3020,7 @@
       "agenticIndex": 13.1,
       "costPerTaskUsd": 0.4751,
       "valuePerUsd": 27.6,
-      "inputUsd": 0.375,
+      "inputUsd": 0.38,
       "outputUsd": 2.25
     },
     {
@@ -3150,8 +3150,8 @@
       "agenticIndex": 1.4,
       "costPerTaskUsd": 0.0583,
       "valuePerUsd": 24,
-      "inputUsd": 0.15,
-      "outputUsd": 0.6
+      "inputUsd": null,
+      "outputUsd": null
     },
     {
       "model": "Granite 4.2 8B",
@@ -3170,7 +3170,7 @@
       "agenticIndex": 1.2,
       "costPerTaskUsd": 0.2126,
       "valuePerUsd": 5.6,
-      "inputUsd": 0.135,
+      "inputUsd": 0.14,
       "outputUsd": 0.2
     },
     {
