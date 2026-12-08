@@ -148,50 +148,40 @@ Open [localhost:5183](http://localhost:5183). Run `pnpm -C site build` to genera
 
 ## Model benchmarks
 
-Snapshot date: 2026-12-07
+Snapshot date: 2026-12-08
 
 | # | Model | Provider | Agentic Index | Cost per task | Output TPS | Weights | API rates (input/output, $/1M) |
 |---:|---|---|---:|---:|---:|---|---|
-| 1 | Claude Fable 5.1 (Max, Default Fallback) | Anthropic | 57.9 | $7.6297 | 84 | Closed weights | $10.00 / $50.00 |
-| 2 | Claude Fable 5.1 (Xhigh, Default Fallback) | Anthropic | 57.2 | $5.9783 | 81 | Closed weights | $10.00 / $50.00 |
-| 3 | Claude Opus 5 (Max) | Anthropic | 56.5 | $5.8584 | 75 | Closed weights | $5.00 / $25.00 |
-| 4 | Qwen3.8 Max (0902) | Alibaba | 56 | $5.4085 | 59 | Closed weights | $2.00 / $6.00 |
-| 5 | Claude Opus 5 (Xhigh) | Anthropic | 55.6 | $4.8778 | 75 | Closed weights | $5.00 / $25.00 |
-| 6 | Muse Spark 1.3 (Max) | Meta | 55.5 | $1.3146 | 106 | Closed weights | $1.25 / $4.25 |
-| 7 | Qwen3.8-Flash-Next | Alibaba | 53.6 | $0.3722 | 94 | Open weights | $0.15 / $0.47 |
-| 8 | Claude Fable 5.1 (High, Default Fallback) | Anthropic | 53.1 | $3.9125 | 82 | Closed weights | $10.00 / $50.00 |
-| 9 | GLM-5.3 (Max) | Z AI | 53.1 | $2.0056 | 83 | Open weights | $1.40 / $4.40 |
-| 10 | Grok 4.6 (High) | SpaceXAI | 53 | $1.4848 | 75 | Closed weights | $2.00 / $6.00 |
+| 1 | Claude Fable 5.1 (Max, Default Fallback) | Anthropic | 57.9 | $12.99 | 85 | Closed weights | $10.00 / $50.00 |
+| 2 | Claude Fable 5.1 (Xhigh, Default Fallback) | Anthropic | 57.2 | $10.85 | 82 | Closed weights | $10.00 / $50.00 |
+| 3 | Claude Opus 5 (Max) | Anthropic | 56.5 | $11.82 | 77 | Closed weights | $5.00 / $25.00 |
+| 4 | Qwen3.8 Max (0902) | Alibaba | 56 | $10.03 | 60 | Closed weights | $2.00 / $6.00 |
+| 5 | Claude Opus 5 (Xhigh) | Anthropic | 55.6 | — | 76 | Closed weights | $5.00 / $25.00 |
+| 6 | Muse Spark 1.3 (Max) | Meta | 55.5 | $2.39 | 109 | Closed weights | $1.25 / $4.25 |
+| 7 | Qwen3.8-Flash-Next | Alibaba | 53.6 | $0.57 | 97 | Open weights | $0.15 / $0.47 |
+| 8 | Claude Fable 5.1 (High, Default Fallback) | Anthropic | 53.1 | $7.54 | 82 | Closed weights | $10.00 / $50.00 |
+| 9 | GLM-5.3 (Max) | Z AI | 53.1 | $5.01 | 83 | Open weights | $1.40 / $4.40 |
+| 10 | Grok 4.6 (High) | SpaceXAI | 53 | — | 74 | Closed weights | $2.00 / $6.00 |
 
 ### Open-weight models
 
 | # | Model | Provider | Agentic Index | Cost per task | Output TPS | Weights | API rates (input/output, $/1M) |
 |---:|---|---|---:|---:|---:|---|---|
-| 1 | Qwen3.8-Flash-Next | Alibaba | 53.6 | $0.3722 | 94 | Open weights | $0.15 / $0.47 |
-| 2 | GLM-5.3 (Max) | Z AI | 53.1 | $2.0056 | 83 | Open weights | $1.40 / $4.40 |
-| 3 | GLM-5.3-Flash (Max) | Z AI | 50.9 | $0.2836 | 57 | Open weights | $0.15 / $0.50 |
-| 4 | Qwen3.8 2.4T A95B | Alibaba | 50.1 | $2.1552 | 43 | Open weights | $2.00 / $6.00 |
-| 5 | Kimi K3 (Max) | Kimi | 50 | $2.0001 | 39 | Open weights | $3.00 / $15.00 |
-| 6 | Qwen3.8 27B (Xhigh) | Alibaba | 45.8 | $1.1464 | 65 | Open weights | $0.50 / $3.00 |
-| 7 | Qwen3.8 27B (Medium) | Alibaba | 44.4 | $1.2709 | 68 | Open weights | $0.50 / $3.00 |
-| 8 | DeepSeek V4 Pro 0813 (Max) | DeepSeek | 41.3 | $0.674 | 88 | Open weights | $1.32 / $3.96 |
-| 9 | DeepSeek V4 Flash 0731 (Max) | DeepSeek | 41 | $0.1775 | 115 | Open weights | $0.14 / $0.28 |
-| 10 | Qwen3.8 27B (Low) | Alibaba | 38.9 | $1.1702 | 75 | Open weights | $0.50 / $3.00 |
+| 1 | Qwen3.8-Flash-Next | Alibaba | 53.6 | $0.57 | 97 | Open weights | $0.15 / $0.47 |
+| 2 | GLM-5.3 (Max) | Z AI | 53.1 | $5.01 | 83 | Open weights | $1.40 / $4.40 |
+| 3 | GLM-5.3-Flash (Max) | Z AI | 50.9 | $0.58 | 57 | Open weights | $0.15 / $0.50 |
+| 4 | Qwen3.8 2.4T A95B | Alibaba | 50.1 | — | 42 | Open weights | $2.00 / $6.00 |
+| 5 | Kimi K3 (Max) | Kimi | 50 | — | 38 | Open weights | $3.00 / $15.00 |
+| 6 | Qwen3.8 27B (Xhigh) | Alibaba | 45.8 | $3.53 | 66 | Open weights | $0.50 / $3.00 |
+| 7 | Qwen3.8 27B (Medium) | Alibaba | 44.4 | $2.51 | 73 | Open weights | $0.50 / $3.00 |
+| 8 | DeepSeek V4 Pro 0813 (Max) | DeepSeek | 41.3 | $1.77 | 91 | Open weights | $1.32 / $3.96 |
+| 9 | DeepSeek V4 Flash 0731 (Max) | DeepSeek | 41 | — | 135 | Open weights | $0.14 / $0.28 |
+| 10 | Qwen3.8 27B (Low) | Alibaba | 38.9 | $1.91 | 79 | Open weights | $0.50 / $3.00 |
 
 ### Model value (Agentic Index ≥ 40)
 
 | # | Model | Provider | Agentic Index | Cost per task | Output TPS | Weights | API rates (input/output, $/1M) |
 |---:|---|---|---:|---:|---:|---|---|
-| 1 | GPT-5.6 Luna (Max) | OpenAI | 42.1 | $0.1783 | 99 | Closed weights | $0.20 / $1.20 |
-| 2 | DeepSeek V4 Flash 0731 (Max) | DeepSeek | 41 | $0.1775 | 115 | Open weights | $0.14 / $0.28 |
-| 3 | GLM-5.3-Flash (Max) | Z AI | 50.9 | $0.2836 | 57 | Open weights | $0.15 / $0.50 |
-| 4 | Qwen3.8-Flash-Next | Alibaba | 53.6 | $0.3722 | 94 | Open weights | $0.15 / $0.47 |
-| 5 | Grok 4.6 (Low) | SpaceXAI | 41.2 | $0.3758 | 64 | Closed weights | $2.00 / $6.00 |
-| 6 | GPT-5.6 Terra (Xhigh) | OpenAI | 41.4 | $0.6318 | 85 | Closed weights | $2.00 / $12.00 |
-| 7 | DeepSeek V4 Pro 0813 (Max) | DeepSeek | 41.3 | $0.674 | 88 | Open weights | $1.32 / $3.96 |
-| 8 | GPT-5.6 Sol (High) | OpenAI | 44.2 | $0.808 | 105 | Closed weights | $5.00 / $30.00 |
-| 9 | Grok 4.5 (High) | SpaceXAI | 41.2 | $0.7603 | 71 | Closed weights | $2.00 / $6.00 |
-| 10 | Muse Spark 1.2 (Xhigh) | Meta | 43.2 | $0.812 | 234 | Closed weights | $1.25 / $4.25 |
 
 ## Update the data
 
