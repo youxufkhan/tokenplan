@@ -1,27 +1,27 @@
 {
   "markets:US:chatgpt-go": {
-    "checkedAt": "2026-12-10T15:26:54.619Z",
+    "checkedAt": "2026-12-11T16:31:46.011Z",
     "sourceUrl": "https://apps.apple.com/us/app/chatgpt/id6448311069",
     "extractorVersion": "appstore-v2",
     "status": "ambiguous",
     "evidence": "Product, currency and monthly period could not be matched uniquely"
   },
   "markets:US:chatgpt-plus": {
-    "checkedAt": "2026-12-10T15:26:54.643Z",
+    "checkedAt": "2026-12-11T16:31:46.046Z",
     "sourceUrl": "https://apps.apple.com/us/app/chatgpt/id6448311069",
     "extractorVersion": "appstore-v2",
     "status": "ambiguous",
     "evidence": "Product, currency and monthly period could not be matched uniquely"
   },
   "markets:US:chatgpt-pro": {
-    "checkedAt": "2026-12-10T15:26:54.664Z",
+    "checkedAt": "2026-12-11T16:31:46.062Z",
     "sourceUrl": "https://apps.apple.com/us/app/chatgpt/id6448311069",
     "extractorVersion": "appstore-v2",
     "status": "ambiguous",
     "evidence": "Product, currency and monthly period could not be matched uniquely"
   },
   "markets:US:claude-pro": {
-    "checkedAt": "2026-12-10T15:26:54.680Z",
+    "checkedAt": "2026-12-11T16:31:46.489Z",
     "sourceUrl": "https://apps.apple.com/us/app/claude-by-anthropic/id6473753684",
     "extractorVersion": "appstore-v2",
     "status": "exact-match",
@@ -29,7 +29,7 @@
     "candidate": 20
   },
   "markets:US:claude-max": {
-    "checkedAt": "2026-12-10T15:26:54.694Z",
+    "checkedAt": "2026-12-11T16:31:46.499Z",
     "sourceUrl": "https://apps.apple.com/us/app/claude-by-anthropic/id6473753684",
     "extractorVersion": "appstore-v2",
     "status": "exact-match",
@@ -37,7 +37,7 @@
     "candidate": 124.99
   },
   "markets:US:claude-ultra": {
-    "checkedAt": "2026-12-10T15:26:54.707Z",
+    "checkedAt": "2026-12-11T16:31:46.507Z",
     "sourceUrl": "https://apps.apple.com/us/app/claude-by-anthropic/id6473753684",
     "extractorVersion": "appstore-v2",
     "status": "exact-match",
@@ -45,35 +45,35 @@
     "candidate": 249.99
   },
   "markets:US:google-ai-pro": {
-    "checkedAt": "2026-12-10T15:26:54.733Z",
+    "checkedAt": "2026-12-11T16:31:46.519Z",
     "sourceUrl": "https://apps.apple.com/us/app/google-gemini/id6477489729",
     "extractorVersion": "appstore-v2",
     "status": "ambiguous",
     "evidence": "Product, currency and monthly period could not be matched uniquely"
   },
   "markets:PK:chatgpt-go": {
-    "checkedAt": "2026-12-10T15:26:55.075Z",
+    "checkedAt": "2026-12-11T16:31:46.530Z",
     "sourceUrl": "https://apps.apple.com/pk/app/chatgpt/id6448311069",
     "extractorVersion": "appstore-v2",
     "status": "ambiguous",
     "evidence": "Product, currency and monthly period could not be matched uniquely"
   },
   "markets:PK:chatgpt-plus": {
-    "checkedAt": "2026-12-10T15:26:55.089Z",
+    "checkedAt": "2026-12-11T16:31:46.544Z",
     "sourceUrl": "https://apps.apple.com/pk/app/chatgpt/id6448311069",
     "extractorVersion": "appstore-v2",
     "status": "ambiguous",
     "evidence": "Product, currency and monthly period could not be matched uniquely"
   },
   "markets:PK:chatgpt-pro": {
-    "checkedAt": "2026-12-10T15:26:55.105Z",
+    "checkedAt": "2026-12-11T16:31:46.553Z",
     "sourceUrl": "https://apps.apple.com/pk/app/chatgpt/id6448311069",
     "extractorVersion": "appstore-v2",
     "status": "ambiguous",
     "evidence": "Product, currency and monthly period could not be matched uniquely"
   },
   "markets:PK:claude-pro": {
-    "checkedAt": "2026-12-10T15:26:55.462Z",
+    "checkedAt": "2026-12-11T16:31:47.034Z",
     "sourceUrl": "https://apps.apple.com/pk/app/claude-by-anthropic/id6473753684",
     "extractorVersion": "appstore-v2",
     "status": "exact-match",
@@ -81,7 +81,7 @@
     "candidate": 4900
   },
   "markets:PK:claude-max": {
-    "checkedAt": "2026-12-10T15:26:55.476Z",
+    "checkedAt": "2026-12-11T16:31:47.045Z",
     "sourceUrl": "https://apps.apple.com/pk/app/claude-by-anthropic/id6473753684",
     "extractorVersion": "appstore-v2",
     "status": "exact-match",
@@ -89,7 +89,7 @@
     "candidate": 34900
   },
   "markets:PK:claude-ultra": {
-    "checkedAt": "2026-12-10T15:26:55.487Z",
+    "checkedAt": "2026-12-11T16:31:47.053Z",
     "sourceUrl": "https://apps.apple.com/pk/app/claude-by-anthropic/id6473753684",
     "extractorVersion": "appstore-v2",
     "status": "exact-match",
@@ -97,35 +97,35 @@
     "candidate": 69900
   },
   "markets:PK:google-ai-pro": {
-    "checkedAt": "2026-12-10T15:26:55.943Z",
+    "checkedAt": "2026-12-11T16:31:47.621Z",
     "sourceUrl": "https://apps.apple.com/pk/app/google-gemini/id6477489729",
     "extractorVersion": "appstore-v2",
     "status": "ambiguous",
     "evidence": "Product, currency and monthly period could not be matched uniquely"
   },
   "markets:AE:chatgpt-go": {
-    "checkedAt": "2026-12-10T15:26:56.276Z",
+    "checkedAt": "2026-12-11T16:31:48.086Z",
     "sourceUrl": "https://apps.apple.com/ae/app/chatgpt/id6448311069",
     "extractorVersion": "appstore-v2",
     "status": "ambiguous",
     "evidence": "Product, currency and monthly period could not be matched uniquely"
   },
   "markets:AE:chatgpt-plus": {
-    "checkedAt": "2026-12-10T15:26:56.289Z",
+    "checkedAt": "2026-12-11T16:31:48.097Z",
     "sourceUrl": "https://apps.apple.com/ae/app/chatgpt/id6448311069",
     "extractorVersion": "appstore-v2",
     "status": "ambiguous",
     "evidence": "Product, currency and monthly period could not be matched uniquely"
   },
   "markets:AE:chatgpt-pro": {
-    "checkedAt": "2026-12-10T15:26:56.300Z",
+    "checkedAt": "2026-12-11T16:31:48.106Z",
     "sourceUrl": "https://apps.apple.com/ae/app/chatgpt/id6448311069",
     "extractorVersion": "appstore-v2",
     "status": "ambiguous",
     "evidence": "Product, currency and monthly period could not be matched uniquely"
   },
   "markets:AE:claude-pro": {
-    "checkedAt": "2026-12-10T15:26:56.639Z",
+    "checkedAt": "2026-12-11T16:31:48.518Z",
     "sourceUrl": "https://apps.apple.com/ae/app/claude-by-anthropic/id6473753684",
     "extractorVersion": "appstore-v2",
     "status": "exact-match",
@@ -133,7 +133,7 @@
     "candidate": 79.99
   },
   "markets:AE:claude-max": {
-    "checkedAt": "2026-12-10T15:26:56.652Z",
+    "checkedAt": "2026-12-11T16:31:48.527Z",
     "sourceUrl": "https://apps.apple.com/ae/app/claude-by-anthropic/id6473753684",
     "extractorVersion": "appstore-v2",
     "status": "exact-match",
@@ -141,7 +141,7 @@
     "candidate": 499.99
   },
   "markets:AE:claude-ultra": {
-    "checkedAt": "2026-12-10T15:26:56.664Z",
+    "checkedAt": "2026-12-11T16:31:48.538Z",
     "sourceUrl": "https://apps.apple.com/ae/app/claude-by-anthropic/id6473753684",
     "extractorVersion": "appstore-v2",
     "status": "exact-match",
@@ -149,35 +149,35 @@
     "candidate": 999.99
   },
   "markets:AE:google-ai-pro": {
-    "checkedAt": "2026-12-10T15:26:57.200Z",
+    "checkedAt": "2026-12-11T16:31:49.118Z",
     "sourceUrl": "https://apps.apple.com/ae/app/google-gemini/id6477489729",
     "extractorVersion": "appstore-v2",
     "status": "ambiguous",
     "evidence": "Product, currency and monthly period could not be matched uniquely"
   },
   "markets:SA:chatgpt-go": {
-    "checkedAt": "2026-12-10T15:26:57.537Z",
+    "checkedAt": "2026-12-11T16:31:49.536Z",
     "sourceUrl": "https://apps.apple.com/sa/app/chatgpt/id6448311069",
     "extractorVersion": "appstore-v2",
     "status": "ambiguous",
     "evidence": "Product, currency and monthly period could not be matched uniquely"
   },
   "markets:SA:chatgpt-plus": {
-    "checkedAt": "2026-12-10T15:26:57.549Z",
+    "checkedAt": "2026-12-11T16:31:49.546Z",
     "sourceUrl": "https://apps.apple.com/sa/app/chatgpt/id6448311069",
     "extractorVersion": "appstore-v2",
     "status": "ambiguous",
     "evidence": "Product, currency and monthly period could not be matched uniquely"
   },
   "markets:SA:chatgpt-pro": {
-    "checkedAt": "2026-12-10T15:26:57.561Z",
+    "checkedAt": "2026-12-11T16:31:49.558Z",
     "sourceUrl": "https://apps.apple.com/sa/app/chatgpt/id6448311069",
     "extractorVersion": "appstore-v2",
     "status": "ambiguous",
     "evidence": "Product, currency and monthly period could not be matched uniquely"
   },
   "markets:SA:claude-pro": {
-    "checkedAt": "2026-12-10T15:26:57.892Z",
+    "checkedAt": "2026-12-11T16:31:49.957Z",
     "sourceUrl": "https://apps.apple.com/sa/app/claude-by-anthropic/id6473753684",
     "extractorVersion": "appstore-v2",
     "status": "exact-match",
@@ -185,7 +185,7 @@
     "candidate": 89.99
   },
   "markets:SA:claude-max": {
-    "checkedAt": "2026-12-10T15:26:57.905Z",
+    "checkedAt": "2026-12-11T16:31:49.965Z",
     "sourceUrl": "https://apps.apple.com/sa/app/claude-by-anthropic/id6473753684",
     "extractorVersion": "appstore-v2",
     "status": "exact-match",
@@ -193,7 +193,7 @@
     "candidate": 499.99
   },
   "markets:SA:claude-ultra": {
-    "checkedAt": "2026-12-10T15:26:57.918Z",
+    "checkedAt": "2026-12-11T16:31:49.973Z",
     "sourceUrl": "https://apps.apple.com/sa/app/claude-by-anthropic/id6473753684",
     "extractorVersion": "appstore-v2",
     "status": "exact-match",
@@ -201,14 +201,14 @@
     "candidate": 999.99
   },
   "markets:SA:google-ai-pro": {
-    "checkedAt": "2026-12-10T15:26:58.415Z",
+    "checkedAt": "2026-12-11T16:31:50.489Z",
     "sourceUrl": "https://apps.apple.com/sa/app/google-gemini/id6477489729",
     "extractorVersion": "appstore-v2",
     "status": "ambiguous",
     "evidence": "Product, currency and monthly period could not be matched uniquely"
   },
   "plans:claude-free": {
-    "checkedAt": "2026-12-10T15:27:17.094Z",
+    "checkedAt": "2026-12-11T16:32:06.505Z",
     "sourceUrl": "https://claude.com/pricing",
     "extractorVersion": "subscriptions-v1",
     "status": "exact-match",
@@ -216,15 +216,15 @@
     "candidate": 0
   },
   "plans:claude-pro": {
-    "checkedAt": "2026-12-10T15:27:17.098Z",
+    "checkedAt": "2026-12-11T16:32:06.509Z",
     "sourceUrl": "https://claude.com/pricing",
     "extractorVersion": "subscriptions-v1",
     "status": "exact-match",
-    "evidence": "For everyday work $17 Per month with annual subscription discount ( $200 billed up front). $20 if billed monthly. Try Claude Everything in Free, plus: More usage than Free , every 5 hours and every week * Fable, paid with usage credits New Hand off and schedule tasks Claude Data, plus Sheets and Whiteboards (beta) Claude Code Claude Science Projects More Claude models Claude in Chrome and Microsoft 365",
+    "evidence": "For everyday work $17 Per month with annual subscription discount ( $200 billed up front). $20 if billed monthly. Try Claude Everything in Free, plus: More usage than Free , every 5 hours and every week * Fable, paid with usage credits New Hand off and schedule tasks Claude Data, plus Sheets and Whiteboards (beta) Claude Code Claude Duet § Claude Science Projects More Claude models Claude in Chrome and Microsoft 365",
     "candidate": 20
   },
   "plans:claude-max": {
-    "checkedAt": "2026-12-10T15:27:17.103Z",
+    "checkedAt": "2026-12-11T16:32:06.514Z",
     "sourceUrl": "https://claude.com/pricing",
     "extractorVersion": "subscriptions-v1",
     "status": "exact-match",
@@ -232,92 +232,92 @@
     "candidate": 100
   },
   "plans:claude-ultra": {
-    "checkedAt": "2026-12-10T15:27:17.108Z",
+    "checkedAt": "2026-12-11T16:32:06.519Z",
     "sourceUrl": "https://claude.com/pricing",
     "extractorVersion": "subscriptions-v1",
     "status": "exact-match",
-    "evidence": "For your longest tasks $200 Per month Try Claude Everything in Max, plus: No 5-hour limit ‡ 10x Pro usage every week* $200 a month in API credits, up from $100 on Max † New * Usage limits apply. How fast you reach a limit depends on the model you use, how long your chats are, and how large your files are. ‡ No 5-hour limit for verified accounts . Prices shown don’t include applicable tax. Price and plans are subject to change at Anthropic&#x27;s discretion. Price and plans are subject to change at Anthropic&#x27;s discretion.",
+    "evidence": "For your longest tasks $200 Per month Try Claude Everything in Max, plus: No 5-hour limit ‡ 10x Pro usage every week* $200 a month in API credits, up from $100 on Max † New * Usage limits apply. How fast you reach a limit depends on the model you use, how long your chats are, and how large your files are. ‡ No 5-hour limit for verified accounts . § Claude Duet availability depends on your billing country. Prices shown don’t include applicable tax. Price and plans are subject to change at Anthropic&#x27;s discretion. Price and plans are subject to change at Anthropic&#x27;s discretion.",
     "candidate": 200
   },
   "plans:chatgpt-codex-free": {
-    "checkedAt": "2026-12-10T15:27:17.108Z",
+    "checkedAt": "2026-12-11T16:32:06.519Z",
     "sourceUrl": "https://developers.openai.com/codex/pricing",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
     "evidence": "No product-specific extractor"
   },
   "plans:chatgpt-go": {
-    "checkedAt": "2026-12-10T15:27:17.108Z",
+    "checkedAt": "2026-12-11T16:32:06.519Z",
     "sourceUrl": "https://developers.openai.com/codex/pricing",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
     "evidence": "No product-specific extractor"
   },
   "plans:chatgpt-plus": {
-    "checkedAt": "2026-12-10T15:27:17.108Z",
+    "checkedAt": "2026-12-11T16:32:06.519Z",
     "sourceUrl": "https://developers.openai.com/codex/pricing",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
     "evidence": "No product-specific extractor"
   },
   "plans:chatgpt-pro": {
-    "checkedAt": "2026-12-10T15:27:17.108Z",
+    "checkedAt": "2026-12-11T16:32:06.519Z",
     "sourceUrl": "https://developers.openai.com/codex/pricing",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
     "evidence": "No product-specific extractor"
   },
   "plans:chatgpt-business": {
-    "checkedAt": "2026-12-10T15:27:17.108Z",
+    "checkedAt": "2026-12-11T16:32:06.519Z",
     "sourceUrl": "https://developers.openai.com/codex/pricing",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
     "evidence": "No product-specific extractor"
   },
   "plans:google-ai-pro": {
-    "checkedAt": "2026-12-10T15:27:17.108Z",
+    "checkedAt": "2026-12-11T16:32:06.519Z",
     "sourceUrl": "https://gemini.google/subscriptions/",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
     "evidence": "No product-specific extractor"
   },
   "plans:google-ai-ultra": {
-    "checkedAt": "2026-12-10T15:27:17.108Z",
+    "checkedAt": "2026-12-11T16:32:06.519Z",
     "sourceUrl": "https://gemini.google/subscriptions/",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
     "evidence": "No product-specific extractor"
   },
   "plans:gemini-cli-free": {
-    "checkedAt": "2026-12-10T15:27:17.108Z",
+    "checkedAt": "2026-12-11T16:32:06.519Z",
     "sourceUrl": "https://geminicli.com/docs/resources/quota-and-pricing/",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
     "evidence": "No product-specific extractor"
   },
   "plans:antigravity-free": {
-    "checkedAt": "2026-12-10T15:27:17.108Z",
+    "checkedAt": "2026-12-11T16:32:06.519Z",
     "sourceUrl": "https://antigravity.google/pricing",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
     "evidence": "No product-specific extractor"
   },
   "plans:jules-free": {
-    "checkedAt": "2026-12-10T15:27:17.108Z",
+    "checkedAt": "2026-12-11T16:32:06.519Z",
     "sourceUrl": "https://jules.google/docs/usage-limits/",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
     "evidence": "No product-specific extractor"
   },
   "plans:copilot-free": {
-    "checkedAt": "2026-12-10T15:27:17.108Z",
+    "checkedAt": "2026-12-11T16:32:06.519Z",
     "sourceUrl": "https://github.com/features/copilot/plans",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
     "evidence": "Extractor supports regular monthly USD prices only"
   },
   "plans:copilot-pro": {
-    "checkedAt": "2026-12-10T15:27:17.111Z",
+    "checkedAt": "2026-12-11T16:32:06.522Z",
     "sourceUrl": "https://github.com/features/copilot/plans",
     "extractorVersion": "subscriptions-v1",
     "status": "exact-match",
@@ -325,7 +325,7 @@
     "candidate": 10
   },
   "plans:copilot-pro-plus": {
-    "checkedAt": "2026-12-10T15:27:17.115Z",
+    "checkedAt": "2026-12-11T16:32:06.526Z",
     "sourceUrl": "https://github.com/features/copilot/plans",
     "extractorVersion": "subscriptions-v1",
     "status": "exact-match",
@@ -333,7 +333,7 @@
     "candidate": 39
   },
   "plans:copilot-max": {
-    "checkedAt": "2026-12-10T15:27:17.119Z",
+    "checkedAt": "2026-12-11T16:32:06.530Z",
     "sourceUrl": "https://github.com/features/copilot/plans",
     "extractorVersion": "subscriptions-v1",
     "status": "exact-match",
@@ -341,673 +341,673 @@
     "candidate": 100
   },
   "plans:cursor-free": {
-    "checkedAt": "2026-12-10T15:27:17.119Z",
+    "checkedAt": "2026-12-11T16:32:06.530Z",
     "sourceUrl": "https://cursor.com/pricing",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
     "evidence": "No product-specific extractor"
   },
   "plans:cursor-plus": {
-    "checkedAt": "2026-12-10T15:27:17.119Z",
+    "checkedAt": "2026-12-11T16:32:06.530Z",
     "sourceUrl": "https://cursor.com/pricing",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
     "evidence": "No product-specific extractor"
   },
   "plans:cursor-premium": {
-    "checkedAt": "2026-12-10T15:27:17.119Z",
+    "checkedAt": "2026-12-11T16:32:06.530Z",
     "sourceUrl": "https://cursor.com/pricing",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
     "evidence": "No product-specific extractor"
   },
   "plans:cursor-super": {
-    "checkedAt": "2026-12-10T15:27:17.119Z",
+    "checkedAt": "2026-12-11T16:32:06.530Z",
     "sourceUrl": "https://cursor.com/pricing",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
     "evidence": "No product-specific extractor"
   },
   "plans:cursor-ultra": {
-    "checkedAt": "2026-12-10T15:27:17.119Z",
+    "checkedAt": "2026-12-11T16:32:06.530Z",
     "sourceUrl": "https://cursor.com/pricing",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
     "evidence": "No product-specific extractor"
   },
   "plans:windsurf-devin-free": {
-    "checkedAt": "2026-12-10T15:27:17.119Z",
+    "checkedAt": "2026-12-11T16:32:06.530Z",
     "sourceUrl": "https://devin.ai/pricing",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
     "evidence": "No product-specific extractor"
   },
   "plans:windsurf-devin-pro": {
-    "checkedAt": "2026-12-10T15:27:17.119Z",
+    "checkedAt": "2026-12-11T16:32:06.530Z",
     "sourceUrl": "https://devin.ai/pricing",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
     "evidence": "No product-specific extractor"
   },
   "plans:windsurf-devin-max": {
-    "checkedAt": "2026-12-10T15:27:17.119Z",
+    "checkedAt": "2026-12-11T16:32:06.530Z",
     "sourceUrl": "https://devin.ai/pricing",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
     "evidence": "No product-specific extractor"
   },
   "plans:kiro-free": {
-    "checkedAt": "2026-12-10T15:27:17.119Z",
+    "checkedAt": "2026-12-11T16:32:06.530Z",
     "sourceUrl": "https://kiro.dev/pricing/",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
     "evidence": "No product-specific extractor"
   },
   "plans:kiro-pro": {
-    "checkedAt": "2026-12-10T15:27:17.119Z",
+    "checkedAt": "2026-12-11T16:32:06.530Z",
     "sourceUrl": "https://kiro.dev/pricing/",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
     "evidence": "No product-specific extractor"
   },
   "plans:kiro-pro-plus": {
-    "checkedAt": "2026-12-10T15:27:17.119Z",
+    "checkedAt": "2026-12-11T16:32:06.530Z",
     "sourceUrl": "https://kiro.dev/pricing/",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
     "evidence": "No product-specific extractor"
   },
   "plans:kiro-pro-max": {
-    "checkedAt": "2026-12-10T15:27:17.119Z",
+    "checkedAt": "2026-12-11T16:32:06.530Z",
     "sourceUrl": "https://kiro.dev/pricing/",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
     "evidence": "No product-specific extractor"
   },
   "plans:kiro-power": {
-    "checkedAt": "2026-12-10T15:27:17.119Z",
+    "checkedAt": "2026-12-11T16:32:06.530Z",
     "sourceUrl": "https://kiro.dev/pricing/",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
     "evidence": "No product-specific extractor"
   },
   "plans:augment-standard": {
-    "checkedAt": "2026-12-10T15:27:17.119Z",
+    "checkedAt": "2026-12-11T16:32:06.530Z",
     "sourceUrl": "https://www.augmentcode.com/pricing",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
     "evidence": "No product-specific extractor"
   },
   "plans:augment-business": {
-    "checkedAt": "2026-12-10T15:27:17.119Z",
+    "checkedAt": "2026-12-11T16:32:06.530Z",
     "sourceUrl": "https://www.augmentcode.com/pricing",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
     "evidence": "No product-specific extractor"
   },
   "plans:factory-pro": {
-    "checkedAt": "2026-12-10T15:27:17.119Z",
+    "checkedAt": "2026-12-11T16:32:06.530Z",
     "sourceUrl": "https://factory.com/pricing",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
     "evidence": "No product-specific extractor"
   },
   "plans:factory-plus": {
-    "checkedAt": "2026-12-10T15:27:17.119Z",
+    "checkedAt": "2026-12-11T16:32:06.530Z",
     "sourceUrl": "https://factory.com/pricing",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
     "evidence": "No product-specific extractor"
   },
   "plans:factory-max": {
-    "checkedAt": "2026-12-10T15:27:17.119Z",
+    "checkedAt": "2026-12-11T16:32:06.530Z",
     "sourceUrl": "https://factory.com/pricing",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
     "evidence": "No product-specific extractor"
   },
   "plans:zed-personal": {
-    "checkedAt": "2026-12-10T15:27:17.119Z",
+    "checkedAt": "2026-12-11T16:32:06.530Z",
     "sourceUrl": "https://zed.dev/pricing",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
     "evidence": "No product-specific extractor"
   },
   "plans:zed-pro": {
-    "checkedAt": "2026-12-10T15:27:17.119Z",
+    "checkedAt": "2026-12-11T16:32:06.530Z",
     "sourceUrl": "https://zed.dev/pricing",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
     "evidence": "No product-specific extractor"
   },
   "plans:kilo-free": {
-    "checkedAt": "2026-12-10T15:27:17.119Z",
+    "checkedAt": "2026-12-11T16:32:06.530Z",
     "sourceUrl": "https://kilo.ai/pricing",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
     "evidence": "No product-specific extractor"
   },
   "plans:kilo-pass": {
-    "checkedAt": "2026-12-10T15:27:17.119Z",
+    "checkedAt": "2026-12-11T16:32:06.530Z",
     "sourceUrl": "https://kilo.ai/pricing",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
     "evidence": "No product-specific extractor"
   },
   "plans:qoder-free": {
-    "checkedAt": "2026-12-10T15:27:17.119Z",
+    "checkedAt": "2026-12-11T16:32:06.530Z",
     "sourceUrl": "https://docs.qoder.com/account/pricing",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
     "evidence": "No product-specific extractor"
   },
   "plans:qoder-lite": {
-    "checkedAt": "2026-12-10T15:27:17.119Z",
+    "checkedAt": "2026-12-11T16:32:06.530Z",
     "sourceUrl": "https://docs.qoder.com/account/pricing",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
     "evidence": "No product-specific extractor"
   },
   "plans:qoder-pro": {
-    "checkedAt": "2026-12-10T15:27:17.119Z",
+    "checkedAt": "2026-12-11T16:32:06.530Z",
     "sourceUrl": "https://docs.qoder.com/account/pricing",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
     "evidence": "No product-specific extractor"
   },
   "plans:qoder-pro-plus": {
-    "checkedAt": "2026-12-10T15:27:17.119Z",
+    "checkedAt": "2026-12-11T16:32:06.530Z",
     "sourceUrl": "https://docs.qoder.com/account/pricing",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
     "evidence": "No product-specific extractor"
   },
   "plans:qoder-ultra": {
-    "checkedAt": "2026-12-10T15:27:17.119Z",
+    "checkedAt": "2026-12-11T16:32:06.530Z",
     "sourceUrl": "https://docs.qoder.com/account/pricing",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
     "evidence": "No product-specific extractor"
   },
   "plans:trae-free": {
-    "checkedAt": "2026-12-10T15:27:17.119Z",
+    "checkedAt": "2026-12-11T16:32:06.530Z",
     "sourceUrl": "https://www.trae.ai/pricing",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
     "evidence": "No product-specific extractor"
   },
   "plans:trae-pro": {
-    "checkedAt": "2026-12-10T15:27:17.119Z",
+    "checkedAt": "2026-12-11T16:32:06.530Z",
     "sourceUrl": "https://www.trae.ai/pricing",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
     "evidence": "No product-specific extractor"
   },
   "plans:trae-pro-plus": {
-    "checkedAt": "2026-12-10T15:27:17.119Z",
+    "checkedAt": "2026-12-11T16:32:06.530Z",
     "sourceUrl": "https://www.trae.ai/pricing",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
     "evidence": "No product-specific extractor"
   },
   "plans:trae-ultra": {
-    "checkedAt": "2026-12-10T15:27:17.119Z",
+    "checkedAt": "2026-12-11T16:32:06.530Z",
     "sourceUrl": "https://www.trae.ai/pricing",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
     "evidence": "No product-specific extractor"
   },
   "plans:ollama-pro": {
-    "checkedAt": "2026-12-10T15:27:17.119Z",
+    "checkedAt": "2026-12-11T16:32:06.530Z",
     "sourceUrl": "https://ollama.com/pricing",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
     "evidence": "No product-specific extractor"
   },
   "plans:ollama-max": {
-    "checkedAt": "2026-12-10T15:27:17.119Z",
+    "checkedAt": "2026-12-11T16:32:06.530Z",
     "sourceUrl": "https://ollama.com/pricing",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
     "evidence": "No product-specific extractor"
   },
   "plans:opencode-go": {
-    "checkedAt": "2026-12-10T15:27:17.119Z",
+    "checkedAt": "2026-12-11T16:32:06.530Z",
     "sourceUrl": "https://opencode.ai/docs/go/",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
     "evidence": "No product-specific extractor"
   },
   "plans:opencode-go-plus": {
-    "checkedAt": "2026-12-10T15:27:17.119Z",
+    "checkedAt": "2026-12-11T16:32:06.530Z",
     "sourceUrl": "https://opencode.ai/docs/go/",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
     "evidence": "No product-specific extractor"
   },
   "plans:opencode-zen-free": {
-    "checkedAt": "2026-12-10T15:27:17.119Z",
+    "checkedAt": "2026-12-11T16:32:06.530Z",
     "sourceUrl": "https://opencode.ai/docs/zen/",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
     "evidence": "No product-specific extractor"
   },
   "plans:fireworks-fire-pass": {
-    "checkedAt": "2026-12-10T15:27:17.119Z",
+    "checkedAt": "2026-12-11T16:32:06.530Z",
     "sourceUrl": "https://fireworks.ai/pricing",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
     "evidence": "No product-specific extractor"
   },
   "plans:xai-supergrok": {
-    "checkedAt": "2026-12-10T15:27:17.119Z",
+    "checkedAt": "2026-12-11T16:32:06.530Z",
     "sourceUrl": "https://x.ai/grok",
     "extractorVersion": "subscriptions-v1",
     "status": "fetch-failed",
     "evidence": "HTTP 403"
   },
   "plans:xai-grok-build": {
-    "checkedAt": "2026-12-10T15:27:17.120Z",
+    "checkedAt": "2026-12-11T16:32:06.531Z",
     "sourceUrl": "https://x.ai/grok",
     "extractorVersion": "subscriptions-v1",
     "status": "fetch-failed",
     "evidence": "HTTP 403"
   },
   "plans:amp-hobby": {
-    "checkedAt": "2026-12-10T15:27:17.120Z",
+    "checkedAt": "2026-12-11T16:32:06.531Z",
     "sourceUrl": "https://ampcode.com/pricing",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
     "evidence": "No product-specific extractor"
   },
   "plans:amp-individual": {
-    "checkedAt": "2026-12-10T15:27:17.120Z",
+    "checkedAt": "2026-12-11T16:32:06.531Z",
     "sourceUrl": "https://ampcode.com/pricing",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
     "evidence": "No product-specific extractor"
   },
   "plans:openrouter-free": {
-    "checkedAt": "2026-12-10T15:27:17.120Z",
+    "checkedAt": "2026-12-11T16:32:06.531Z",
     "sourceUrl": "https://openrouter.ai/pricing",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
     "evidence": "No product-specific extractor"
   },
   "api:deepseek-flash-global": {
-    "checkedAt": "2026-12-10T15:27:17.135Z",
+    "checkedAt": "2026-12-11T16:32:06.543Z",
     "sourceUrl": "https://api-docs.deepseek.com/quick_start/pricing",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
     "evidence": "API rate extraction requires a product-specific adapter"
   },
   "api:deepseek-v4-pro-global": {
-    "checkedAt": "2026-12-10T15:27:17.135Z",
+    "checkedAt": "2026-12-11T16:32:06.543Z",
     "sourceUrl": "https://api-docs.deepseek.com/quick_start/pricing",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
     "evidence": "API rate extraction requires a product-specific adapter"
   },
   "api:zai-glm-5-3-global": {
-    "checkedAt": "2026-12-10T15:27:17.135Z",
+    "checkedAt": "2026-12-11T16:32:06.543Z",
     "sourceUrl": "https://docs.z.ai/guides/overview/pricing",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
     "evidence": "API rate extraction requires a product-specific adapter"
   },
   "api:zai-glm-5-3-flashx-global": {
-    "checkedAt": "2026-12-10T15:27:17.135Z",
+    "checkedAt": "2026-12-11T16:32:06.543Z",
     "sourceUrl": "https://docs.z.ai/guides/overview/pricing",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
     "evidence": "API rate extraction requires a product-specific adapter"
   },
   "api:kimi-k3-1-pro-global": {
-    "checkedAt": "2026-12-10T15:27:17.135Z",
+    "checkedAt": "2026-12-11T16:32:06.543Z",
     "sourceUrl": "https://platform.kimi.ai/docs/pricing/chat",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
     "evidence": "API rate extraction requires a product-specific adapter"
   },
   "api:kimi-k2-7-code-global": {
-    "checkedAt": "2026-12-10T15:27:17.135Z",
+    "checkedAt": "2026-12-11T16:32:06.543Z",
     "sourceUrl": "https://platform.kimi.ai/docs/pricing/chat",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
     "evidence": "API rate extraction requires a product-specific adapter"
   },
   "api:minimax-m3-global": {
-    "checkedAt": "2026-12-10T15:27:17.135Z",
+    "checkedAt": "2026-12-11T16:32:06.543Z",
     "sourceUrl": "https://platform.minimax.io/docs/pricing/overview",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
     "evidence": "API rate extraction requires a product-specific adapter"
   },
   "api:minimax-m3-1-flash-global": {
-    "checkedAt": "2026-12-10T15:27:17.135Z",
+    "checkedAt": "2026-12-11T16:32:06.543Z",
     "sourceUrl": "https://platform.minimax.io/docs/pricing/overview",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
     "evidence": "API rate extraction requires a product-specific adapter"
   },
   "api:mimo-v2-6-pro-global": {
-    "checkedAt": "2026-12-10T15:27:17.135Z",
+    "checkedAt": "2026-12-11T16:32:06.543Z",
     "sourceUrl": "https://mimo.mi.com/static/docs/price/pay-as-you-go.md",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
     "evidence": "API rate extraction requires a product-specific adapter"
   },
   "api:mimo-v2-6-flash-global": {
-    "checkedAt": "2026-12-10T15:27:17.135Z",
+    "checkedAt": "2026-12-11T16:32:06.543Z",
     "sourceUrl": "https://mimo.mi.com/static/docs/price/pay-as-you-go.md",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
     "evidence": "API rate extraction requires a product-specific adapter"
   },
   "api:claude-opus-5-5": {
-    "checkedAt": "2026-12-10T15:27:17.135Z",
+    "checkedAt": "2026-12-11T16:32:06.543Z",
     "sourceUrl": "https://platform.claude.com/docs/en/about-claude/pricing",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
     "evidence": "API rate extraction requires a product-specific adapter"
   },
   "api:claude-sonnet-5-5": {
-    "checkedAt": "2026-12-10T15:27:17.135Z",
+    "checkedAt": "2026-12-11T16:32:06.543Z",
     "sourceUrl": "https://platform.claude.com/docs/en/about-claude/pricing",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
     "evidence": "API rate extraction requires a product-specific adapter"
   },
   "api:claude-haiku-5-5": {
-    "checkedAt": "2026-12-10T15:27:17.135Z",
+    "checkedAt": "2026-12-11T16:32:06.543Z",
     "sourceUrl": "https://platform.claude.com/docs/en/about-claude/pricing",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
     "evidence": "API rate extraction requires a product-specific adapter"
   },
   "api:gpt-6-1-sol": {
-    "checkedAt": "2026-12-10T15:27:17.135Z",
+    "checkedAt": "2026-12-11T16:32:06.543Z",
     "sourceUrl": "https://developers.openai.com/api/docs/pricing",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
     "evidence": "API rate extraction requires a product-specific adapter"
   },
   "api:gpt-6-1-terra": {
-    "checkedAt": "2026-12-10T15:27:17.135Z",
+    "checkedAt": "2026-12-11T16:32:06.543Z",
     "sourceUrl": "https://developers.openai.com/api/docs/pricing",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
     "evidence": "API rate extraction requires a product-specific adapter"
   },
   "api:gpt-5-3-codex": {
-    "checkedAt": "2026-12-10T15:27:17.135Z",
+    "checkedAt": "2026-12-11T16:32:06.543Z",
     "sourceUrl": "https://developers.openai.com/api/docs/pricing",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
     "evidence": "API rate extraction requires a product-specific adapter"
   },
   "api:gemini-4-argon": {
-    "checkedAt": "2026-12-10T15:27:17.135Z",
+    "checkedAt": "2026-12-11T16:32:06.543Z",
     "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
     "evidence": "API rate extraction requires a product-specific adapter"
   },
   "api:gemini-3-8-flash": {
-    "checkedAt": "2026-12-10T15:27:17.135Z",
+    "checkedAt": "2026-12-11T16:32:06.543Z",
     "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
     "evidence": "API rate extraction requires a product-specific adapter"
   },
   "api:gemini-3-5-flash-lite": {
-    "checkedAt": "2026-12-10T15:27:17.135Z",
+    "checkedAt": "2026-12-11T16:32:06.543Z",
     "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
     "evidence": "API rate extraction requires a product-specific adapter"
   },
   "api:grok-4-7": {
-    "checkedAt": "2026-12-10T15:27:17.135Z",
+    "checkedAt": "2026-12-11T16:32:06.543Z",
     "sourceUrl": "https://docs.x.ai/developers/pricing",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
     "evidence": "API rate extraction requires a product-specific adapter"
   },
   "api:grok-build-0-1": {
-    "checkedAt": "2026-12-10T15:27:17.135Z",
+    "checkedAt": "2026-12-11T16:32:06.543Z",
     "sourceUrl": "https://docs.x.ai/developers/pricing",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
     "evidence": "API rate extraction requires a product-specific adapter"
   },
   "api:grok-4-3": {
-    "checkedAt": "2026-12-10T15:27:17.135Z",
+    "checkedAt": "2026-12-11T16:32:06.543Z",
     "sourceUrl": "https://docs.x.ai/developers/pricing",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
     "evidence": "API rate extraction requires a product-specific adapter"
   },
   "api:mistral-large-4": {
-    "checkedAt": "2026-12-10T15:27:17.135Z",
+    "checkedAt": "2026-12-11T16:32:06.543Z",
     "sourceUrl": "https://docs.mistral.ai/inference/pricing",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
     "evidence": "API rate extraction requires a product-specific adapter"
   },
   "api:mistral-small-4": {
-    "checkedAt": "2026-12-10T15:27:17.135Z",
+    "checkedAt": "2026-12-11T16:32:06.543Z",
     "sourceUrl": "https://docs.mistral.ai/inference/pricing",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
     "evidence": "API rate extraction requires a product-specific adapter"
   },
   "api:meta-muse-wonder": {
-    "checkedAt": "2026-12-10T15:27:17.135Z",
+    "checkedAt": "2026-12-11T16:32:06.543Z",
     "sourceUrl": "https://dev.meta.ai/docs/pricing-rate-limits",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
     "evidence": "API rate extraction requires a product-specific adapter"
   },
   "api:meta-muse-spark-1-3": {
-    "checkedAt": "2026-12-10T15:27:17.135Z",
+    "checkedAt": "2026-12-11T16:32:06.543Z",
     "sourceUrl": "https://dev.meta.ai/docs/pricing-rate-limits",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
     "evidence": "API rate extraction requires a product-specific adapter"
   },
   "markets:US:kimi-code-plus": {
-    "checkedAt": "2026-12-10T15:26:58.592Z",
+    "checkedAt": "2026-12-11T16:31:50.720Z",
     "sourceUrl": "https://apps.apple.com/us/app/kimi-your-personal-ai-agent/id6474233312?platform=ipad",
     "extractorVersion": "appstore-v2",
     "status": "ambiguous",
     "evidence": "Product, currency and monthly period could not be matched uniquely"
   },
   "markets:US:kimi-code-pro": {
-    "checkedAt": "2026-12-10T15:26:58.610Z",
+    "checkedAt": "2026-12-11T16:31:50.731Z",
     "sourceUrl": "https://apps.apple.com/us/app/kimi-your-personal-ai-agent/id6474233312?platform=ipad",
     "extractorVersion": "appstore-v2",
     "status": "ambiguous",
     "evidence": "Product, currency and monthly period could not be matched uniquely"
   },
   "markets:US:kimi-code-max": {
-    "checkedAt": "2026-12-10T15:26:58.620Z",
+    "checkedAt": "2026-12-11T16:31:50.738Z",
     "sourceUrl": "https://apps.apple.com/us/app/kimi-your-personal-ai-agent/id6474233312?platform=ipad",
     "extractorVersion": "appstore-v2",
     "status": "ambiguous",
     "evidence": "Product, currency and monthly period could not be matched uniquely"
   },
   "markets:US:kimi-code-ultra": {
-    "checkedAt": "2026-12-10T15:26:58.630Z",
+    "checkedAt": "2026-12-11T16:31:50.744Z",
     "sourceUrl": "https://apps.apple.com/us/app/kimi-your-personal-ai-agent/id6474233312?platform=ipad",
     "extractorVersion": "appstore-v2",
     "status": "ambiguous",
     "evidence": "Product, currency and monthly period could not be matched uniquely"
   },
   "markets:PK:kimi-code-plus": {
-    "checkedAt": "2026-12-10T15:26:58.807Z",
+    "checkedAt": "2026-12-11T16:31:50.985Z",
     "sourceUrl": "https://apps.apple.com/pk/app/kimi-your-personal-ai-agent/id6474233312?platform=ipad",
     "extractorVersion": "appstore-v2",
     "status": "ambiguous",
     "evidence": "Product, currency and monthly period could not be matched uniquely"
   },
   "markets:PK:kimi-code-pro": {
-    "checkedAt": "2026-12-10T15:26:58.820Z",
+    "checkedAt": "2026-12-11T16:31:50.993Z",
     "sourceUrl": "https://apps.apple.com/pk/app/kimi-your-personal-ai-agent/id6474233312?platform=ipad",
     "extractorVersion": "appstore-v2",
     "status": "ambiguous",
     "evidence": "Product, currency and monthly period could not be matched uniquely"
   },
   "markets:PK:kimi-code-ultra": {
-    "checkedAt": "2026-12-10T15:26:58.830Z",
+    "checkedAt": "2026-12-11T16:31:50.998Z",
     "sourceUrl": "https://apps.apple.com/pk/app/kimi-your-personal-ai-agent/id6474233312?platform=ipad",
     "extractorVersion": "appstore-v2",
     "status": "ambiguous",
     "evidence": "Product, currency and monthly period could not be matched uniquely"
   },
   "markets:AE:kimi-code-plus": {
-    "checkedAt": "2026-12-10T15:26:59.015Z",
+    "checkedAt": "2026-12-11T16:31:51.222Z",
     "sourceUrl": "https://apps.apple.com/ae/app/kimi-your-personal-ai-agent/id6474233312?platform=ipad",
     "extractorVersion": "appstore-v2",
     "status": "ambiguous",
     "evidence": "Product, currency and monthly period could not be matched uniquely"
   },
   "markets:AE:kimi-code-pro": {
-    "checkedAt": "2026-12-10T15:26:59.028Z",
+    "checkedAt": "2026-12-11T16:31:51.229Z",
     "sourceUrl": "https://apps.apple.com/ae/app/kimi-your-personal-ai-agent/id6474233312?platform=ipad",
     "extractorVersion": "appstore-v2",
     "status": "ambiguous",
     "evidence": "Product, currency and monthly period could not be matched uniquely"
   },
   "markets:AE:kimi-code-max": {
-    "checkedAt": "2026-12-10T15:26:59.038Z",
+    "checkedAt": "2026-12-11T16:31:51.234Z",
     "sourceUrl": "https://apps.apple.com/ae/app/kimi-your-personal-ai-agent/id6474233312?platform=ipad",
     "extractorVersion": "appstore-v2",
     "status": "ambiguous",
     "evidence": "Product, currency and monthly period could not be matched uniquely"
   },
   "markets:AE:kimi-code-ultra": {
-    "checkedAt": "2026-12-10T15:26:59.048Z",
+    "checkedAt": "2026-12-11T16:31:51.242Z",
     "sourceUrl": "https://apps.apple.com/ae/app/kimi-your-personal-ai-agent/id6474233312?platform=ipad",
     "extractorVersion": "appstore-v2",
     "status": "ambiguous",
     "evidence": "Product, currency and monthly period could not be matched uniquely"
   },
   "markets:SA:kimi-code-plus": {
-    "checkedAt": "2026-12-10T15:26:59.262Z",
+    "checkedAt": "2026-12-11T16:31:51.463Z",
     "sourceUrl": "https://apps.apple.com/sa/app/kimi-your-personal-ai-agent/id6474233312?platform=ipad",
     "extractorVersion": "appstore-v2",
     "status": "ambiguous",
     "evidence": "Product, currency and monthly period could not be matched uniquely"
   },
   "markets:SA:kimi-code-pro": {
-    "checkedAt": "2026-12-10T15:26:59.273Z",
+    "checkedAt": "2026-12-11T16:31:51.470Z",
     "sourceUrl": "https://apps.apple.com/sa/app/kimi-your-personal-ai-agent/id6474233312?platform=ipad",
     "extractorVersion": "appstore-v2",
     "status": "ambiguous",
     "evidence": "Product, currency and monthly period could not be matched uniquely"
   },
   "markets:SA:kimi-code-max": {
-    "checkedAt": "2026-12-10T15:26:59.281Z",
+    "checkedAt": "2026-12-11T16:31:51.475Z",
     "sourceUrl": "https://apps.apple.com/sa/app/kimi-your-personal-ai-agent/id6474233312?platform=ipad",
     "extractorVersion": "appstore-v2",
     "status": "ambiguous",
     "evidence": "Product, currency and monthly period could not be matched uniquely"
   },
   "markets:SA:kimi-code-ultra": {
-    "checkedAt": "2026-12-10T15:26:59.290Z",
+    "checkedAt": "2026-12-11T16:31:51.481Z",
     "sourceUrl": "https://apps.apple.com/sa/app/kimi-your-personal-ai-agent/id6474233312?platform=ipad",
     "extractorVersion": "appstore-v2",
     "status": "ambiguous",
     "evidence": "Product, currency and monthly period could not be matched uniquely"
   },
   "plans:zai-glm-coding-lite": {
-    "checkedAt": "2026-12-10T15:27:17.121Z",
+    "checkedAt": "2026-12-11T16:32:06.532Z",
     "sourceUrl": "https://zcode.z.ai/pricing.html",
     "extractorVersion": "provider-subscriptions-v1",
     "status": "ambiguous",
     "evidence": "GLM paired prices require explicit billing-period confirmation"
   },
   "plans:zai-glm-coding-pro": {
-    "checkedAt": "2026-12-10T15:27:17.121Z",
+    "checkedAt": "2026-12-11T16:32:06.532Z",
     "sourceUrl": "https://zcode.z.ai/pricing.html",
     "extractorVersion": "provider-subscriptions-v1",
     "status": "ambiguous",
     "evidence": "GLM paired prices require explicit billing-period confirmation"
   },
   "plans:zai-glm-coding-max": {
-    "checkedAt": "2026-12-10T15:27:17.121Z",
+    "checkedAt": "2026-12-11T16:32:06.532Z",
     "sourceUrl": "https://zcode.z.ai/pricing.html",
     "extractorVersion": "provider-subscriptions-v1",
     "status": "ambiguous",
     "evidence": "GLM paired prices require explicit billing-period confirmation"
   },
   "plans:xiaomi-mimo-token-lite": {
-    "checkedAt": "2026-12-10T15:27:17.121Z",
+    "checkedAt": "2026-12-11T16:32:06.532Z",
     "sourceUrl": "https://mimo.mi.com/static/docs/price/token-plan.md",
     "extractorVersion": "subscriptions-v1",
     "status": "fetch-failed",
     "evidence": "HTTP 404"
   },
   "plans:xiaomi-mimo-token-standard": {
-    "checkedAt": "2026-12-10T15:27:17.122Z",
+    "checkedAt": "2026-12-11T16:32:06.533Z",
     "sourceUrl": "https://mimo.mi.com/static/docs/price/token-plan.md",
     "extractorVersion": "subscriptions-v1",
     "status": "fetch-failed",
     "evidence": "HTTP 404"
   },
   "plans:xiaomi-mimo-token-pro": {
-    "checkedAt": "2026-12-10T15:27:17.123Z",
+    "checkedAt": "2026-12-11T16:32:06.533Z",
     "sourceUrl": "https://mimo.mi.com/static/docs/price/token-plan.md",
     "extractorVersion": "subscriptions-v1",
     "status": "fetch-failed",
     "evidence": "HTTP 404"
   },
   "plans:xiaomi-mimo-token-max": {
-    "checkedAt": "2026-12-10T15:27:17.123Z",
+    "checkedAt": "2026-12-11T16:32:06.533Z",
     "sourceUrl": "https://mimo.mi.com/static/docs/price/token-plan.md",
     "extractorVersion": "subscriptions-v1",
     "status": "fetch-failed",
     "evidence": "HTTP 404"
   },
   "plans:kimi-code-plus": {
-    "checkedAt": "2026-12-10T15:27:17.123Z",
+    "checkedAt": "2026-12-11T16:32:06.534Z",
     "sourceUrl": "https://apps.apple.com/us/app/kimi-your-personal-ai-agent/id6474233312",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
     "evidence": "No product-specific extractor"
   },
   "plans:kimi-code-pro": {
-    "checkedAt": "2026-12-10T15:27:17.123Z",
+    "checkedAt": "2026-12-11T16:32:06.534Z",
     "sourceUrl": "https://apps.apple.com/us/app/kimi-your-personal-ai-agent/id6474233312",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
     "evidence": "No product-specific extractor"
   },
   "plans:kimi-code-max": {
-    "checkedAt": "2026-12-10T15:27:17.123Z",
+    "checkedAt": "2026-12-11T16:32:06.534Z",
     "sourceUrl": "https://apps.apple.com/us/app/kimi-your-personal-ai-agent/id6474233312",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
     "evidence": "No product-specific extractor"
   },
   "plans:kimi-code-ultra": {
-    "checkedAt": "2026-12-10T15:27:17.123Z",
+    "checkedAt": "2026-12-11T16:32:06.534Z",
     "sourceUrl": "https://apps.apple.com/us/app/kimi-your-personal-ai-agent/id6474233312",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
     "evidence": "No product-specific extractor"
   },
   "plans:command-code-go": {
-    "checkedAt": "2026-12-10T15:27:17.125Z",
+    "checkedAt": "2026-12-11T16:32:06.535Z",
     "sourceUrl": "https://commandcode.ai/pricing",
     "extractorVersion": "provider-subscriptions-v1",
     "status": "exact-match",
-    "evidence": "Go; USD/month; processing fee excluded; $1 /month + processing fee Up to $10 in credits included Up to ~$15 usage with deals A buck. Lots of code. Subscribe What&#x27;s included ~9K requests taste-1 model access API access with credits Per-model allowances $10 on GLM-5.2 $10 on Tencent Hy3 $10 on Qwen 3.8 27B $10 on Qwen 3.7 Max $10 on Qwen 3.7 Plus $10 on DeepSeek V4.1 Flash + 18 more models: Kimi, DeepSeek, MiniMax, Qwen, MiMo, Grok, GLM… Free on Glyph Cluster Free on Crux Alpha Free on Flint 1.1 Free on Beam 1.0 Contributor Free on SubQ Savant 1.4 Free on Muse Ember 1.1 Limited usage analyt",
+    "evidence": "Go; USD/month; processing fee excluded; $1 /month + processing fee Up to $10 in credits included Up to ~$15 usage with deals A buck. Lots of code. Subscribe What&#x27;s included ~9K requests taste-1 model access API via extra usage only Per-model allowances $10 on GLM-5.2 $10 on Tencent Hy3 $10 on Qwen 3.8 27B $10 on Qwen 3.7 Max $10 on Qwen 3.7 Plus $10 on DeepSeek V4.1 Flash + 18 more models: Kimi, DeepSeek, MiniMax, Qwen, MiMo, Grok, GLM… Free on Glyph Cluster Free on Crux Alpha Free on Flint 1.1 Free on Beam 1.0 Contributor Free on SubQ Savant 1.4 Free on Muse Ember 1.1 Limited usage analy",
     "candidate": 1
   },
   "plans:command-code-goat": {
-    "checkedAt": "2026-12-10T15:27:17.127Z",
+    "checkedAt": "2026-12-11T16:32:06.537Z",
     "sourceUrl": "https://commandcode.ai/pricing",
     "extractorVersion": "provider-subscriptions-v1",
     "status": "exact-match",
@@ -1015,35 +1015,35 @@
     "candidate": 10
   },
   "plans:command-code-pro": {
-    "checkedAt": "2026-12-10T15:27:17.128Z",
+    "checkedAt": "2026-12-11T16:32:06.538Z",
     "sourceUrl": "https://commandcode.ai/pricing",
     "extractorVersion": "provider-subscriptions-v1",
     "status": "ambiguous",
     "evidence": "Expected one named plan and monthly USD price; generic Max headings cannot identify a variant"
   },
   "plans:command-code-max-10x": {
-    "checkedAt": "2026-12-10T15:27:17.130Z",
+    "checkedAt": "2026-12-11T16:32:06.540Z",
     "sourceUrl": "https://commandcode.ai/pricing",
     "extractorVersion": "provider-subscriptions-v1",
     "status": "ambiguous",
     "evidence": "Expected one named plan and monthly USD price; generic Max headings cannot identify a variant"
   },
   "plans:command-code-max-20x": {
-    "checkedAt": "2026-12-10T15:27:17.131Z",
+    "checkedAt": "2026-12-11T16:32:06.541Z",
     "sourceUrl": "https://commandcode.ai/pricing",
     "extractorVersion": "provider-subscriptions-v1",
     "status": "ambiguous",
     "evidence": "Expected one named plan and monthly USD price; generic Max headings cannot identify a variant"
   },
   "plans:command-code-provider": {
-    "checkedAt": "2026-12-10T15:27:17.135Z",
+    "checkedAt": "2026-12-11T16:32:06.543Z",
     "sourceUrl": "https://commandcode.ai/pricing",
     "extractorVersion": "provider-subscriptions-v1",
     "status": "ambiguous",
     "evidence": "Expected one named plan and monthly USD price; generic Max headings cannot identify a variant"
   },
   "plans:deepseek-api-payg": {
-    "checkedAt": "2026-12-10T15:27:17.135Z",
+    "checkedAt": "2026-12-11T16:32:06.543Z",
     "sourceUrl": "https://www.deepseek.com/harness/data-processing/",
     "extractorVersion": "subscriptions-v1",
     "status": "unsupported",
