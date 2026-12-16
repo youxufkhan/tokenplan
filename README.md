@@ -148,18 +148,18 @@ Open [localhost:5183](http://localhost:5183). Run `pnpm -C site build` to genera
 
 ## Model benchmarks
 
-Snapshot date: 2026-12-15
+Snapshot date: 2026-12-16
 
 | # | Model | Provider | Agentic Index | Cost per task | Output TPS | Weights | API rates (input/output, $/1M) |
 |---:|---|---|---:|---:|---:|---|---|
-| 1 | Claude Fable 5.1 (Max, Default Fallback) | Anthropic | 57.9 | $12.99 | 85 | Closed weights | $10.00 / $50.00 |
-| 2 | Claude Fable 5.1 (Xhigh, Default Fallback) | Anthropic | 57.2 | $10.85 | 88 | Closed weights | $10.00 / $50.00 |
+| 1 | Claude Fable 5.1 (Max, Default Fallback) | Anthropic | 57.9 | $12.99 | 88 | Closed weights | $10.00 / $50.00 |
+| 2 | Claude Fable 5.1 (Xhigh, Default Fallback) | Anthropic | 57.2 | $10.85 | 89 | Closed weights | $10.00 / $50.00 |
 | 3 | Claude Opus 5 (Max) | Anthropic | 56.5 | $11.82 | 81 | Closed weights | $5.00 / $25.00 |
-| 4 | Qwen3.8 Max (0902) | Alibaba | 56 | $10.03 | 65 | Closed weights | $2.00 / $6.00 |
-| 5 | Claude Opus 5 (Xhigh) | Anthropic | 55.6 | — | 80 | Closed weights | $5.00 / $25.00 |
-| 6 | Muse Spark 1.3 (Max) | Meta | 55.5 | $2.39 | 133 | Closed weights | $1.25 / $4.25 |
+| 4 | Qwen3.8 Max (0902) | Alibaba | 56 | $10.03 | 66 | Closed weights | $2.00 / $6.00 |
+| 5 | Claude Opus 5 (Xhigh) | Anthropic | 55.6 | — | 81 | Closed weights | $5.00 / $25.00 |
+| 6 | Muse Spark 1.3 (Max) | Meta | 55.5 | $2.39 | 131 | Closed weights | $1.25 / $4.25 |
 | 7 | Qwen3.8-Flash-Next | Alibaba | 53.6 | $0.57 | 90 | Open weights | $0.15 / $0.47 |
-| 8 | Claude Fable 5.1 (High, Default Fallback) | Anthropic | 53.1 | $7.54 | 87 | Closed weights | $10.00 / $50.00 |
+| 8 | Claude Fable 5.1 (High, Default Fallback) | Anthropic | 53.1 | $7.54 | 89 | Closed weights | $10.00 / $50.00 |
 | 9 | GLM-5.3 (Max) | Z AI | 53.1 | $5.01 | 91 | Open weights | $1.40 / $4.40 |
 | 10 | Grok 4.6 (High) | SpaceXAI | 53 | — | 99 | Closed weights | $2.00 / $6.00 |
 
@@ -169,14 +169,14 @@ Snapshot date: 2026-12-15
 |---:|---|---|---:|---:|---:|---|---|
 | 1 | Qwen3.8-Flash-Next | Alibaba | 53.6 | $0.57 | 90 | Open weights | $0.15 / $0.47 |
 | 2 | GLM-5.3 (Max) | Z AI | 53.1 | $5.01 | 91 | Open weights | $1.40 / $4.40 |
-| 3 | GLM-5.3-Flash (Max) | Z AI | 50.9 | $0.58 | 61 | Open weights | $0.15 / $0.50 |
-| 4 | Qwen3.8 2.4T A95B | Alibaba | 50.1 | — | 41 | Open weights | $2.00 / $6.00 |
-| 5 | Kimi K3 (Max) | Kimi | 50 | — | 45 | Open weights | $3.00 / $15.00 |
+| 3 | GLM-5.3-Flash (Max) | Z AI | 50.9 | $0.58 | 62 | Open weights | $0.15 / $0.50 |
+| 4 | Qwen3.8 2.4T A95B | Alibaba | 50.1 | — | 42 | Open weights | $2.00 / $6.00 |
+| 5 | Kimi K3 (Max) | Kimi | 50 | — | 47 | Open weights | $3.00 / $15.00 |
 | 6 | Qwen3.8 27B (Xhigh) | Alibaba | 45.8 | $3.53 | 65 | Open weights | $0.50 / $3.00 |
-| 7 | Qwen3.8 27B (Medium) | Alibaba | 44.4 | $2.51 | 73 | Open weights | $0.50 / $3.00 |
-| 8 | DeepSeek V4 Pro 0813 (Max) | DeepSeek | 41.3 | $1.77 | 94 | Open weights | $1.32 / $3.96 |
-| 9 | DeepSeek V4 Flash 0731 (Max) | DeepSeek | 41 | — | 160 | Open weights | $0.14 / $0.28 |
-| 10 | Qwen3.8 27B (Low) | Alibaba | 38.9 | $1.91 | 74 | Open weights | $0.50 / $3.00 |
+| 7 | Qwen3.8 27B (Medium) | Alibaba | 44.4 | $2.51 | 77 | Open weights | $0.50 / $3.00 |
+| 8 | DeepSeek V4 Pro 0813 (Max) | DeepSeek | 41.3 | $1.77 | 96 | Open weights | $1.32 / $3.96 |
+| 9 | DeepSeek V4 Flash 0731 (Max) | DeepSeek | 41 | — | 165 | Open weights | $0.14 / $0.28 |
+| 10 | Qwen3.8 27B (Low) | Alibaba | 38.9 | $1.91 | 75 | Open weights | $0.50 / $3.00 |
 
 ### Model value (Agentic Index ≥ 40)
 
