@@ -2115,7 +2115,7 @@
     },
     {
       "model": "GLM-5.3 (Max)",
-      "creator": "Z AI",
+      "creator": "Z.ai",
       "openWeights": true,
       "agenticIndex": 53.1,
       "costPerTaskUsd": 5.01,
@@ -2145,7 +2145,7 @@
     },
     {
       "model": "GLM-5.3-Flash (Max)",
-      "creator": "Z AI",
+      "creator": "Z.ai",
       "openWeights": true,
       "agenticIndex": 50.9,
       "costPerTaskUsd": 0.58,
