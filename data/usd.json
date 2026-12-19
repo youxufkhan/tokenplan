@@ -2360,8 +2360,8 @@
       "agenticIndex": 22.5,
       "costPerTaskUsd": 1.35,
       "valuePerUsd": 16.7,
-      "inputUsd": 1,
-      "outputUsd": 4.05
+      "inputUsd": 1.2,
+      "outputUsd": 5
     },
     {
       "model": "Qwen3.8 27B (Non-reasoning)",
