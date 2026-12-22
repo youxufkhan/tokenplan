@@ -238,11 +238,12 @@
     },
     "models": [
       "GPT-6.3 Astra",
+      "GPT-6.2 Astra",
       "GPT-6.2 Sol",
       "GPT-6.1 Terra",
       "GPT-6 Luna"
     ],
-    "quota": "Local msgs per 5h (estimates): GPT-6.3 Astra 18-150, GPT-6.2 Sol 17-180, GPT-6.1 Terra 35-285, GPT-6 Luna 350-3000; weekly limits may apply; extend with credits",
+    "quota": "Local msgs per 5h (estimates): GPT-6.3 Astra 18-150, GPT-6.2 Astra 6-50, GPT-6.2 Sol 17-180, GPT-6.1 Terra 35-285, GPT-6 Luna 350-3000; weekly limits may apply; extend with credits",
     "quotaWindow": {
       "fiveHours": "GPT-6.2 Sol 17-180 msgs (est.)",
       "week": "may apply",
@@ -274,6 +275,7 @@
     },
     "models": [
       "GPT-6.3 Astra",
+      "GPT-6.2 Astra",
       "GPT-6.2 Sol",
       "GPT-6.1 Terra",
       "GPT-6 Luna"
@@ -310,6 +312,7 @@
     },
     "models": [
       "GPT-6.3 Astra",
+      "GPT-6.2 Astra",
       "GPT-6.2 Sol",
       "GPT-6.1 Terra",
       "GPT-6 Luna"
@@ -2577,7 +2580,6 @@
       "note": "U.S. Apple App Store reference, not a verified web checkout price."
     },
     "models": [
-      "Kimi K3.1 Pro",
       "Kimi K3"
     ],
     "quota": "Shared membership credit pool. Current Plus-and-higher plans include Kimi Code; exact usage limits depend on plan generation.",
@@ -2616,7 +2618,6 @@
       "note": "U.S. Apple App Store reference, not a verified web checkout price."
     },
     "models": [
-      "Kimi K3.1 Pro",
       "Kimi K3"
     ],
     "quota": "Shared membership credit pool. Current Plus-and-higher plans include Kimi Code; exact usage limits depend on plan generation.",
@@ -2655,7 +2656,6 @@
       "note": "U.S. Apple App Store reference, not a verified web checkout price."
     },
     "models": [
-      "Kimi K3.1 Pro",
       "Kimi K3"
     ],
     "quota": "Shared membership credit pool. Current Plus-and-higher plans include Kimi Code; exact usage limits depend on plan generation.",
@@ -2694,7 +2694,6 @@
       "note": "U.S. Apple App Store reference, not a verified web checkout price."
     },
     "models": [
-      "Kimi K3.1 Pro",
       "Kimi K3"
     ],
     "quota": "Shared membership credit pool. Current Plus-and-higher plans include Kimi Code; exact usage limits depend on plan generation.",
