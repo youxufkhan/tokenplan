@@ -1,6 +1,6 @@
 # Additional provider sources
 
-Research checked on November 9, 2026. Country views distinguish observed storefront prices from USD conversions. A public USD offer does not establish country eligibility.
+Research checked on December 22, 2026. Country views distinguish observed storefront prices from USD conversions. A public USD offer does not establish country eligibility.
 
 ## GLM Coding Plan
 
@@ -15,11 +15,11 @@ Z.ai's international Lite, Pro and Max plans are distinct from BigModel's China 
 The official Token Plan Markdown includes individual and team tables, monthly and annual prices, USD and CNY amounts, and vendor credits. The catalog uses individual USD offers. Credits are not token counts. Annual totals are billed annually. Token Plan quota and standard API balances are separate.
 
 - https://mimo.mi.com/static/docs/price/token-plan.md
-- https://mimo.mi.com/static/docs/price/pay-as-you-go.md
+- https://mimo.mi.com/docs/en-US/price/pay-as-you-go (the older `/static/` Markdown path returns 404)
 
 ## Command Code
 
-Use commandcode.ai, not command.new. The public pricing page and documentation disagree about some included credits and estimated request counts. Display the subscription fee and processing-fee condition; hold conflicting benefits for review. The Provider plan charges a subscription in addition to usage.
+Use commandcode.ai, not command.new. The public pricing page and documentation agreed on included credits and usage windows on December 22, 2026. Request counts are estimates. Display the subscription fee and processing-fee condition; hold any new conflict for review. The Provider plan charges a subscription in addition to usage. On December 22, 2026 the pricing page listed MOAT ($10) instead of Provider.
 
 - https://commandcode.ai/pricing
 - https://commandcode.ai/docs/resources/pricing-limits
@@ -34,6 +34,27 @@ The official app is published by Moonshot AI with Apple app ID 6474233312. Prese
 - https://apps.apple.com/pk/app/kimi-your-personal-ai-agent/id6474233312
 - https://apps.apple.com/ae/app/kimi-your-personal-ai-agent/id6474233312
 - https://apps.apple.com/sa/app/kimi-your-personal-ai-agent/id6474233312
+
+On December 22, 2026 the App Store listing returned 404 in every tracked storefront, so the stored Kimi prices are the November 9 observations.
+
+## Cursor and Grok
+
+`cursor.com/pricing` redirects to Grok's pricing page. Plus, Premium, Super and Ultra are one subscription covering Grok, Grok Build and X. The `cursor-*` rows carry those tiers.
+
+- https://grok.com/pricing
+
+## MiniMax M Plan
+
+Go, Explore and Build prices come from the regular-price column of the monthly-offer page, whose first-month discount ended on October 14, 2026. The purchase page loads prices by script, and no readable official page showed the Scale price.
+
+- https://platform.minimax.io/docs/m-plan/monthly-offer
+- https://platform.minimax.io/docs/m-plan/intro
+
+## Muse Code
+
+Meta documents four tiers but gives no prices in its documentation.
+
+- https://dev.meta.ai/docs/muse-code/subscriptions
 
 ## DeepSeek
 
