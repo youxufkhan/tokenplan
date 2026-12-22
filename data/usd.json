@@ -2400,8 +2400,8 @@
       "agenticIndex": 8.5,
       "costPerTaskUsd": 0.15,
       "valuePerUsd": 56.7,
-      "inputUsd": 0.3,
-      "outputUsd": 1.2
+      "inputUsd": 0.32,
+      "outputUsd": 1.35
     },
     {
       "model": "Mistral Medium 3.5",
