@@ -1,4 +1,5 @@
 import { extractNewProvider } from "./provider-extractors.mjs";
+import { pickPrice } from "./sync-lib.mjs";
 /** Conservative product-scoped extractors. Unsupported markup stays unverified. */
 export function guardPrice(next, previous) {
   return Number.isFinite(next) && next >= 0 && (next === previous
@@ -43,6 +44,10 @@ export function matchStorePrice(iap, quote) {
   const storefront = { US: "us", PK: "pk", AE: "ae", SA: "sa" }[quote.market];
   if (new URL(quote.sourceUrl).pathname.split("/")[1] !== storefront) return null;
   const matches = iap.filter((item) => item.label === quote.match && item.currency === quote.currency
-    && (item.period === "month" || (quote.productId && item.productId === quote.productId && quote.period === "month")));
-  return matches.length === 1 ? matches[0] : null;
+    // Some labels omit the period; quote.period records that a person confirmed the product is monthly.
+    && (item.period === "month" || (item.period === null && quote.period === "month")));
+  if (new Set(matches.map((item) => item.amount)).size === 1) return matches[0];
+  // An annual product can share the label; only the price near the recorded one is the same product.
+  const amount = pickPrice(matches, quote.match, quote.amount);
+  return matches.find((item) => item.amount === amount) ?? null;
 }

@@ -664,7 +664,7 @@
   {
     "id": "cursor-free",
     "vendor": "Cursor",
-    "name": "Cursor Free",
+    "name": "Cursor / Grok Free",
     "region": "global",
     "kind": "free",
     "price": {
@@ -690,14 +690,14 @@
     "verifiedAt": "2026-12-22",
     "status": "active",
     "confidence": "medium",
-    "notes": "Cursor's pricing page now redirects to Grok: one subscription covers Grok, Grok Build and X benefits. Legacy Cursor plans keep working.",
+    "notes": "One xAI subscription covers Cursor, Grok, Grok Build and X benefits. The App Store still uses SuperGrok names. Legacy Cursor plans keep working.",
     "quotaUnit": null,
     "platformId": "cursor"
   },
   {
     "id": "cursor-plus",
     "vendor": "Cursor",
-    "name": "Cursor Plus",
+    "name": "Cursor / Grok Plus",
     "region": "global",
     "kind": "ide",
     "price": {
@@ -723,14 +723,14 @@
     "verifiedAt": "2026-12-22",
     "status": "active",
     "confidence": "medium",
-    "notes": "Cursor's pricing page now redirects to Grok: one subscription covers Grok, Grok Build and X benefits. Legacy Cursor plans keep working.",
+    "notes": "One xAI subscription covers Cursor, Grok, Grok Build and X benefits. The App Store still uses SuperGrok names. Legacy Cursor plans keep working.",
     "quotaUnit": null,
     "platformId": "cursor"
   },
   {
     "id": "cursor-premium",
     "vendor": "Cursor",
-    "name": "Cursor Premium",
+    "name": "Cursor / Grok Premium",
     "region": "global",
     "kind": "ide",
     "price": {
@@ -757,14 +757,14 @@
     "verifiedAt": "2026-12-22",
     "status": "active",
     "confidence": "high",
-    "notes": "Cursor's pricing page now redirects to Grok: one subscription covers Grok, Grok Build and X benefits. Legacy Cursor plans keep working.",
+    "notes": "One xAI subscription covers Cursor, Grok, Grok Build and X benefits. The App Store still uses SuperGrok names. Legacy Cursor plans keep working.",
     "quotaUnit": "multiplier",
     "platformId": "cursor"
   },
   {
     "id": "cursor-super",
     "vendor": "Cursor",
-    "name": "Cursor Super",
+    "name": "Cursor / Grok Super",
     "region": "global",
     "kind": "ide",
     "price": {
@@ -791,14 +791,14 @@
     "verifiedAt": "2026-12-22",
     "status": "active",
     "confidence": "high",
-    "notes": "Cursor's pricing page now redirects to Grok: one subscription covers Grok, Grok Build and X benefits. Legacy Cursor plans keep working.",
+    "notes": "One xAI subscription covers Cursor, Grok, Grok Build and X benefits. The App Store still uses SuperGrok names. Legacy Cursor plans keep working.",
     "quotaUnit": "multiplier",
     "platformId": "cursor"
   },
   {
     "id": "cursor-ultra",
     "vendor": "Cursor",
-    "name": "Cursor Ultra",
+    "name": "Cursor / Grok Ultra",
     "region": "global",
     "kind": "ide",
     "price": {
@@ -825,7 +825,7 @@
     "verifiedAt": "2026-12-22",
     "status": "active",
     "confidence": "high",
-    "notes": "Cursor's pricing page now redirects to Grok: one subscription covers Grok, Grok Build and X benefits. Legacy Cursor plans keep working.",
+    "notes": "One xAI subscription covers Cursor, Grok, Grok Build and X benefits. The App Store still uses SuperGrok names. Legacy Cursor plans keep working.",
     "quotaUnit": "multiplier",
     "platformId": "cursor"
   },
@@ -1970,72 +1970,6 @@
     "notes": "Fireworks calls Fire Pass experimental and does not publish a price.",
     "quotaUnit": null,
     "platformId": "fireworks"
-  },
-  {
-    "id": "xai-supergrok",
-    "vendor": "xAI",
-    "name": "SuperGrok",
-    "region": "global",
-    "kind": "coding-plan",
-    "price": {
-      "amount": null,
-      "currency": "USD",
-      "period": "month",
-      "firstPeriodAmount": null,
-      "note": null
-    },
-    "models": [
-      "Grok"
-    ],
-    "quota": "Not on Grok's web pricing page, which now lists Plus, Premium, Super and Ultra",
-    "quotaWindow": {
-      "fiveHours": null,
-      "week": null,
-      "month": null
-    },
-    "tokenAllowance": null,
-    "multimodal": true,
-    "buyUrl": "https://grok.com/pricing",
-    "sourceUrl": "https://grok.com/pricing",
-    "verifiedAt": "2026-12-22",
-    "status": "active",
-    "confidence": "low",
-    "notes": "SuperGrok names remain on the Apple App Store. Web prices are $8, $30, $100 and $200, the same subscription as the Cursor rows.",
-    "quotaUnit": null,
-    "platformId": "xai"
-  },
-  {
-    "id": "xai-grok-build",
-    "vendor": "xAI",
-    "name": "Grok Build",
-    "region": "global",
-    "kind": "coding-plan",
-    "price": {
-      "amount": null,
-      "currency": "USD",
-      "period": "month",
-      "firstPeriodAmount": null,
-      "note": null
-    },
-    "models": [
-      "Grok"
-    ],
-    "quota": "Included in Grok plans from Plus ($8/month); no separate price",
-    "quotaWindow": {
-      "fiveHours": null,
-      "week": null,
-      "month": null
-    },
-    "tokenAllowance": null,
-    "multimodal": true,
-    "buyUrl": "https://grok.com/pricing",
-    "sourceUrl": "https://grok.com/pricing",
-    "verifiedAt": "2026-12-22",
-    "status": "active",
-    "confidence": "low",
-    "notes": "Sold as part of the Grok subscription; see the Cursor rows for each tier.",
-    "quotaUnit": null,
-    "platformId": "xai"
   },
   {
     "id": "amp-hobby",

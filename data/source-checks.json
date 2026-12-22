@@ -599,20 +599,6 @@
     "status": "unsupported",
     "evidence": "No product-specific extractor"
   },
-  "plans:xai-supergrok": {
-    "checkedAt": "2026-12-22T07:37:22.497Z",
-    "sourceUrl": "https://x.ai/grok",
-    "extractorVersion": "subscriptions-v1",
-    "status": "fetch-failed",
-    "evidence": "HTTP 403"
-  },
-  "plans:xai-grok-build": {
-    "checkedAt": "2026-12-22T07:37:22.498Z",
-    "sourceUrl": "https://x.ai/grok",
-    "extractorVersion": "subscriptions-v1",
-    "status": "fetch-failed",
-    "evidence": "HTTP 403"
-  },
   "plans:amp-hobby": {
     "checkedAt": "2026-12-22T07:37:22.498Z",
     "sourceUrl": "https://ampcode.com/pricing",

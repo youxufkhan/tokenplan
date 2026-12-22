@@ -19,7 +19,8 @@
       "channel": "Apple App Store",
       "sourceUrl": "https://apps.apple.com/us/app/chatgpt/id6448311069",
       "verifiedAt": "2026-12-22",
-      "match": "ChatGPT Go"
+      "match": "ChatGPT Go",
+      "period": "month"
     },
     {
       "market": "US",
@@ -29,7 +30,8 @@
       "channel": "Apple App Store",
       "sourceUrl": "https://apps.apple.com/us/app/chatgpt/id6448311069",
       "verifiedAt": "2026-12-22",
-      "match": "ChatGPT Plus"
+      "match": "ChatGPT Plus",
+      "period": "month"
     },
     {
       "market": "US",
@@ -39,7 +41,8 @@
       "channel": "Apple App Store",
       "sourceUrl": "https://apps.apple.com/us/app/chatgpt/id6448311069",
       "verifiedAt": "2026-12-22",
-      "match": "ChatGPT Pro 100"
+      "match": "ChatGPT Pro 100",
+      "period": "month"
     },
     {
       "market": "US",
@@ -82,7 +85,8 @@
       "channel": "Apple App Store",
       "sourceUrl": "https://apps.apple.com/us/app/google-gemini/id6477489729",
       "verifiedAt": "2026-12-22",
-      "match": "Google AI Pro (5 TB)"
+      "match": "Google AI Pro (5 TB)",
+      "period": "month"
     },
     {
       "market": "PK",
@@ -92,7 +96,8 @@
       "channel": "Apple App Store",
       "sourceUrl": "https://apps.apple.com/pk/app/chatgpt/id6448311069",
       "verifiedAt": "2026-12-22",
-      "match": "ChatGPT Go"
+      "match": "ChatGPT Go",
+      "period": "month"
     },
     {
       "market": "PK",
@@ -102,7 +107,8 @@
       "channel": "Apple App Store",
       "sourceUrl": "https://apps.apple.com/pk/app/chatgpt/id6448311069",
       "verifiedAt": "2026-12-22",
-      "match": "ChatGPT Plus"
+      "match": "ChatGPT Plus",
+      "period": "month"
     },
     {
       "market": "PK",
@@ -112,7 +118,8 @@
       "channel": "Apple App Store",
       "sourceUrl": "https://apps.apple.com/pk/app/chatgpt/id6448311069",
       "verifiedAt": "2026-12-22",
-      "match": "ChatGPT Pro 100"
+      "match": "ChatGPT Pro 100",
+      "period": "month"
     },
     {
       "market": "PK",
@@ -155,7 +162,8 @@
       "channel": "Apple App Store",
       "sourceUrl": "https://apps.apple.com/pk/app/google-gemini/id6477489729",
       "verifiedAt": "2026-12-22",
-      "match": "Google AI Pro (5 TB)"
+      "match": "Google AI Pro (5 TB)",
+      "period": "month"
     },
     {
       "market": "AE",
@@ -165,7 +173,8 @@
       "channel": "Apple App Store",
       "sourceUrl": "https://apps.apple.com/ae/app/chatgpt/id6448311069",
       "verifiedAt": "2026-12-22",
-      "match": "ChatGPT Go"
+      "match": "ChatGPT Go",
+      "period": "month"
     },
     {
       "market": "AE",
@@ -175,7 +184,8 @@
       "channel": "Apple App Store",
       "sourceUrl": "https://apps.apple.com/ae/app/chatgpt/id6448311069",
       "verifiedAt": "2026-12-22",
-      "match": "ChatGPT Plus"
+      "match": "ChatGPT Plus",
+      "period": "month"
     },
     {
       "market": "AE",
@@ -185,7 +195,8 @@
       "channel": "Apple App Store",
       "sourceUrl": "https://apps.apple.com/ae/app/chatgpt/id6448311069",
       "verifiedAt": "2026-12-22",
-      "match": "ChatGPT Pro 100"
+      "match": "ChatGPT Pro 100",
+      "period": "month"
     },
     {
       "market": "AE",
@@ -228,7 +239,8 @@
       "channel": "Apple App Store",
       "sourceUrl": "https://apps.apple.com/ae/app/google-gemini/id6477489729",
       "verifiedAt": "2026-12-22",
-      "match": "Google AI Pro (5 TB)"
+      "match": "Google AI Pro (5 TB)",
+      "period": "month"
     },
     {
       "market": "SA",
@@ -238,7 +250,8 @@
       "channel": "Apple App Store",
       "sourceUrl": "https://apps.apple.com/sa/app/chatgpt/id6448311069",
       "verifiedAt": "2026-12-22",
-      "match": "ChatGPT Go"
+      "match": "ChatGPT Go",
+      "period": "month"
     },
     {
       "market": "SA",
@@ -248,7 +261,8 @@
       "channel": "Apple App Store",
       "sourceUrl": "https://apps.apple.com/sa/app/chatgpt/id6448311069",
       "verifiedAt": "2026-12-22",
-      "match": "ChatGPT Plus"
+      "match": "ChatGPT Plus",
+      "period": "month"
     },
     {
       "market": "SA",
@@ -258,7 +272,8 @@
       "channel": "Apple App Store",
       "sourceUrl": "https://apps.apple.com/sa/app/chatgpt/id6448311069",
       "verifiedAt": "2026-12-22",
-      "match": "ChatGPT Pro 100"
+      "match": "ChatGPT Pro 100",
+      "period": "month"
     },
     {
       "market": "SA",
@@ -301,7 +316,8 @@
       "channel": "Apple App Store",
       "sourceUrl": "https://apps.apple.com/sa/app/google-gemini/id6477489729",
       "verifiedAt": "2026-12-22",
-      "match": "Google AI Pro (5 TB)"
+      "match": "Google AI Pro (5 TB)",
+      "period": "month"
     },
     {
       "market": "US",

@@ -122,7 +122,7 @@ export function renderPlans(ctx: Ctx): HTMLElement {
       if (!["all", "paid", "free"].includes(state.kind) && p.kind !== state.kind) return false;
       if (state.vendor !== "all" && p.vendor !== state.vendor) return false;
       if (p.monthlyUsd != null && p.monthlyUsd > state.max) return false;
-      return !q || `${p.vendor} ${p.name} ${(p.models ?? []).join(" ")} ${p.quota ?? ""}`.toLocaleLowerCase().includes(q);
+      return !q || `${p.vendor} ${p.name} ${(p.models ?? []).join(" ")} ${p.quota ?? ""} ${p.notes ?? ""}`.toLocaleLowerCase().includes(q);
     });
     const price = (p: UsdPlan, missing: number) => p.monthlyUsd ?? missing;
     found.sort({

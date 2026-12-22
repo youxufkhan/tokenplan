@@ -39,7 +39,7 @@ On December 22, 2026 the App Store listing returned 404 in every tracked storefr
 
 ## Cursor and Grok
 
-`cursor.com/pricing` redirects to Grok's pricing page. Plus, Premium, Super and Ultra are one subscription covering Grok, Grok Build and X. The `cursor-*` rows carry those tiers.
+`cursor.com/pricing` redirects to Grok's pricing page. Plus, Premium, Super and Ultra are one subscription covering Grok, Grok Build and X. The `cursor-*` rows carry those tiers and replaced the separate SuperGrok and Grok Build rows on December 22, 2026. Apple still sells the subscription under SuperGrok names.
 
 - https://grok.com/pricing
 
