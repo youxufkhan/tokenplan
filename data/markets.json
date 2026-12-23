@@ -1,13 +1,13 @@
 {
   "fx": {
     "rates": {
-      "PKR": 276.5503,
+      "PKR": 276.5257,
       "AED": 3.6725,
       "SAR": 3.75
     },
-    "date": "2026-12-22",
-    "publishedAt": "2026-12-22T00:02:31.000Z",
-    "fetchedAt": "2026-12-22T07:36:59.982Z",
+    "date": "2026-12-23",
+    "publishedAt": "2026-12-23T00:02:31.000Z",
+    "fetchedAt": "2026-12-23T07:21:28.016Z",
     "sourceUrl": "https://open.er-api.com/v6/latest/USD"
   },
   "quotes": [
@@ -20,7 +20,8 @@
       "sourceUrl": "https://apps.apple.com/us/app/chatgpt/id6448311069",
       "verifiedAt": "2026-12-22",
       "match": "ChatGPT Go",
-      "period": "month"
+      "period": "month",
+      "priceVerifiedAt": "2026-12-23"
     },
     {
       "market": "US",
@@ -31,7 +32,8 @@
       "sourceUrl": "https://apps.apple.com/us/app/chatgpt/id6448311069",
       "verifiedAt": "2026-12-22",
       "match": "ChatGPT Plus",
-      "period": "month"
+      "period": "month",
+      "priceVerifiedAt": "2026-12-23"
     },
     {
       "market": "US",
@@ -42,7 +44,8 @@
       "sourceUrl": "https://apps.apple.com/us/app/chatgpt/id6448311069",
       "verifiedAt": "2026-12-22",
       "match": "ChatGPT Pro 100",
-      "period": "month"
+      "period": "month",
+      "priceVerifiedAt": "2026-12-23"
     },
     {
       "market": "US",
@@ -53,7 +56,7 @@
       "sourceUrl": "https://apps.apple.com/us/app/claude-by-anthropic/id6473753684",
       "verifiedAt": "2026-11-04",
       "match": "Claude Pro - Monthly",
-      "priceVerifiedAt": "2026-12-22"
+      "priceVerifiedAt": "2026-12-23"
     },
     {
       "market": "US",
@@ -64,7 +67,7 @@
       "sourceUrl": "https://apps.apple.com/us/app/claude-by-anthropic/id6473753684",
       "verifiedAt": "2026-11-04",
       "match": "Claude Max - Monthly",
-      "priceVerifiedAt": "2026-12-22"
+      "priceVerifiedAt": "2026-12-23"
     },
     {
       "market": "US",
@@ -75,7 +78,7 @@
       "sourceUrl": "https://apps.apple.com/us/app/claude-by-anthropic/id6473753684",
       "verifiedAt": "2026-11-04",
       "match": "Claude Ultra - Monthly",
-      "priceVerifiedAt": "2026-12-22"
+      "priceVerifiedAt": "2026-12-23"
     },
     {
       "market": "US",
@@ -86,7 +89,8 @@
       "sourceUrl": "https://apps.apple.com/us/app/google-gemini/id6477489729",
       "verifiedAt": "2026-12-22",
       "match": "Google AI Pro (5 TB)",
-      "period": "month"
+      "period": "month",
+      "priceVerifiedAt": "2026-12-23"
     },
     {
       "market": "PK",
@@ -97,7 +101,8 @@
       "sourceUrl": "https://apps.apple.com/pk/app/chatgpt/id6448311069",
       "verifiedAt": "2026-12-22",
       "match": "ChatGPT Go",
-      "period": "month"
+      "period": "month",
+      "priceVerifiedAt": "2026-12-23"
     },
     {
       "market": "PK",
@@ -108,7 +113,8 @@
       "sourceUrl": "https://apps.apple.com/pk/app/chatgpt/id6448311069",
       "verifiedAt": "2026-12-22",
       "match": "ChatGPT Plus",
-      "period": "month"
+      "period": "month",
+      "priceVerifiedAt": "2026-12-23"
     },
     {
       "market": "PK",
@@ -119,7 +125,8 @@
       "sourceUrl": "https://apps.apple.com/pk/app/chatgpt/id6448311069",
       "verifiedAt": "2026-12-22",
       "match": "ChatGPT Pro 100",
-      "period": "month"
+      "period": "month",
+      "priceVerifiedAt": "2026-12-23"
     },
     {
       "market": "PK",
@@ -130,7 +137,7 @@
       "sourceUrl": "https://apps.apple.com/pk/app/claude-by-anthropic/id6473753684",
       "verifiedAt": "2026-11-04",
       "match": "Claude Pro - Monthly",
-      "priceVerifiedAt": "2026-12-22"
+      "priceVerifiedAt": "2026-12-23"
     },
     {
       "market": "PK",
@@ -141,7 +148,7 @@
       "sourceUrl": "https://apps.apple.com/pk/app/claude-by-anthropic/id6473753684",
       "verifiedAt": "2026-11-04",
       "match": "Claude Max - Monthly",
-      "priceVerifiedAt": "2026-12-22"
+      "priceVerifiedAt": "2026-12-23"
     },
     {
       "market": "PK",
@@ -152,7 +159,7 @@
       "sourceUrl": "https://apps.apple.com/pk/app/claude-by-anthropic/id6473753684",
       "verifiedAt": "2026-11-04",
       "match": "Claude Ultra - Monthly",
-      "priceVerifiedAt": "2026-12-22"
+      "priceVerifiedAt": "2026-12-23"
     },
     {
       "market": "PK",
@@ -163,7 +170,8 @@
       "sourceUrl": "https://apps.apple.com/pk/app/google-gemini/id6477489729",
       "verifiedAt": "2026-12-22",
       "match": "Google AI Pro (5 TB)",
-      "period": "month"
+      "period": "month",
+      "priceVerifiedAt": "2026-12-23"
     },
     {
       "market": "AE",
@@ -174,7 +182,8 @@
       "sourceUrl": "https://apps.apple.com/ae/app/chatgpt/id6448311069",
       "verifiedAt": "2026-12-22",
       "match": "ChatGPT Go",
-      "period": "month"
+      "period": "month",
+      "priceVerifiedAt": "2026-12-23"
     },
     {
       "market": "AE",
@@ -185,7 +194,8 @@
       "sourceUrl": "https://apps.apple.com/ae/app/chatgpt/id6448311069",
       "verifiedAt": "2026-12-22",
       "match": "ChatGPT Plus",
-      "period": "month"
+      "period": "month",
+      "priceVerifiedAt": "2026-12-23"
     },
     {
       "market": "AE",
@@ -196,7 +206,8 @@
       "sourceUrl": "https://apps.apple.com/ae/app/chatgpt/id6448311069",
       "verifiedAt": "2026-12-22",
       "match": "ChatGPT Pro 100",
-      "period": "month"
+      "period": "month",
+      "priceVerifiedAt": "2026-12-23"
     },
     {
       "market": "AE",
@@ -207,7 +218,7 @@
       "sourceUrl": "https://apps.apple.com/ae/app/claude-by-anthropic/id6473753684",
       "verifiedAt": "2026-11-04",
       "match": "Claude Pro - Monthly",
-      "priceVerifiedAt": "2026-12-22"
+      "priceVerifiedAt": "2026-12-23"
     },
     {
       "market": "AE",
@@ -218,7 +229,7 @@
       "sourceUrl": "https://apps.apple.com/ae/app/claude-by-anthropic/id6473753684",
       "verifiedAt": "2026-11-04",
       "match": "Claude Max - Monthly",
-      "priceVerifiedAt": "2026-12-22"
+      "priceVerifiedAt": "2026-12-23"
     },
     {
       "market": "AE",
@@ -229,7 +240,7 @@
       "sourceUrl": "https://apps.apple.com/ae/app/claude-by-anthropic/id6473753684",
       "verifiedAt": "2026-11-04",
       "match": "Claude Ultra - Monthly",
-      "priceVerifiedAt": "2026-12-22"
+      "priceVerifiedAt": "2026-12-23"
     },
     {
       "market": "AE",
@@ -240,7 +251,8 @@
       "sourceUrl": "https://apps.apple.com/ae/app/google-gemini/id6477489729",
       "verifiedAt": "2026-12-22",
       "match": "Google AI Pro (5 TB)",
-      "period": "month"
+      "period": "month",
+      "priceVerifiedAt": "2026-12-23"
     },
     {
       "market": "SA",
@@ -251,7 +263,8 @@
       "sourceUrl": "https://apps.apple.com/sa/app/chatgpt/id6448311069",
       "verifiedAt": "2026-12-22",
       "match": "ChatGPT Go",
-      "period": "month"
+      "period": "month",
+      "priceVerifiedAt": "2026-12-23"
     },
     {
       "market": "SA",
@@ -262,7 +275,8 @@
       "sourceUrl": "https://apps.apple.com/sa/app/chatgpt/id6448311069",
       "verifiedAt": "2026-12-22",
       "match": "ChatGPT Plus",
-      "period": "month"
+      "period": "month",
+      "priceVerifiedAt": "2026-12-23"
     },
     {
       "market": "SA",
@@ -273,7 +287,8 @@
       "sourceUrl": "https://apps.apple.com/sa/app/chatgpt/id6448311069",
       "verifiedAt": "2026-12-22",
       "match": "ChatGPT Pro 100",
-      "period": "month"
+      "period": "month",
+      "priceVerifiedAt": "2026-12-23"
     },
     {
       "market": "SA",
@@ -284,7 +299,7 @@
       "sourceUrl": "https://apps.apple.com/sa/app/claude-by-anthropic/id6473753684",
       "verifiedAt": "2026-11-04",
       "match": "Claude Pro - Monthly",
-      "priceVerifiedAt": "2026-12-22"
+      "priceVerifiedAt": "2026-12-23"
     },
     {
       "market": "SA",
@@ -295,7 +310,7 @@
       "sourceUrl": "https://apps.apple.com/sa/app/claude-by-anthropic/id6473753684",
       "verifiedAt": "2026-11-04",
       "match": "Claude Max - Monthly",
-      "priceVerifiedAt": "2026-12-22"
+      "priceVerifiedAt": "2026-12-23"
     },
     {
       "market": "SA",
@@ -306,7 +321,7 @@
       "sourceUrl": "https://apps.apple.com/sa/app/claude-by-anthropic/id6473753684",
       "verifiedAt": "2026-11-04",
       "match": "Claude Ultra - Monthly",
-      "priceVerifiedAt": "2026-12-22"
+      "priceVerifiedAt": "2026-12-23"
     },
     {
       "market": "SA",
@@ -317,7 +332,8 @@
       "sourceUrl": "https://apps.apple.com/sa/app/google-gemini/id6477489729",
       "verifiedAt": "2026-12-22",
       "match": "Google AI Pro (5 TB)",
-      "period": "month"
+      "period": "month",
+      "priceVerifiedAt": "2026-12-23"
     },
     {
       "market": "US",
