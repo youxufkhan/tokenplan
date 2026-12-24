@@ -2700,8 +2700,8 @@
       "agenticIndex": 20.1,
       "costPerTaskUsd": 2.5,
       "valuePerUsd": 8,
-      "inputUsd": 0.55,
-      "outputUsd": 2.3
+      "inputUsd": 0.6,
+      "outputUsd": 2.4
     },
     {
       "model": "Gemini 3.5 Flash-Lite",
