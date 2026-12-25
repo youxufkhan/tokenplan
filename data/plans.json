@@ -32,7 +32,7 @@
     "notes": null,
     "quotaUnit": null,
     "platformId": "anthropic",
-    "priceVerifiedAt": "2026-12-24"
+    "priceVerifiedAt": "2026-12-25"
   },
   {
     "id": "claude-pro",
@@ -69,7 +69,7 @@
     "notes": null,
     "quotaUnit": "multiplier",
     "platformId": "anthropic",
-    "priceVerifiedAt": "2026-12-24"
+    "priceVerifiedAt": "2026-12-25"
   },
   {
     "id": "claude-max",
@@ -112,7 +112,7 @@
     },
     "quotaUnit": "multiplier",
     "platformId": "anthropic",
-    "priceVerifiedAt": "2026-12-24"
+    "priceVerifiedAt": "2026-12-25"
   },
   {
     "id": "claude-ultra",
@@ -155,7 +155,7 @@
     },
     "quotaUnit": "multiplier",
     "platformId": "anthropic",
-    "priceVerifiedAt": "2026-12-24"
+    "priceVerifiedAt": "2026-12-25"
   },
   {
     "id": "chatgpt-codex-free",
@@ -575,7 +575,7 @@
     },
     "quotaUnit": "multiplier",
     "platformId": "github",
-    "priceVerifiedAt": "2026-12-24"
+    "priceVerifiedAt": "2026-12-25"
   },
   {
     "id": "copilot-pro-plus",
@@ -617,7 +617,7 @@
     },
     "quotaUnit": "credits",
     "platformId": "github",
-    "priceVerifiedAt": "2026-12-24"
+    "priceVerifiedAt": "2026-12-25"
   },
   {
     "id": "copilot-max",
@@ -659,7 +659,7 @@
     },
     "quotaUnit": "credits",
     "platformId": "github",
-    "priceVerifiedAt": "2026-12-24"
+    "priceVerifiedAt": "2026-12-25"
   },
   {
     "id": "cursor-free",
